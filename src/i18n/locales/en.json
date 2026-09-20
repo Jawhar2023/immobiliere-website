@@ -1,0 +1,379 @@
+{
+  "common": {
+    "currency": "DT",
+    "brand": "CASASHOP"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "collections": "Collections",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "header": {
+    "location": "Tunis, Tunisia",
+    "reviews": "4.2 (32 reviews)",
+    "searchPlaceholder": "Search products...",
+    "languageLabel": "Language"
+  },
+  "footer": {
+    "tagline": "Your destination for elegant furniture and décor that transforms your home into a refined living space.",
+    "quickLinks": "Quick Links",
+    "categories": "Categories",
+    "contact": "Contact",
+    "address": "Tunis 2046, Tunisia",
+    "hours": "Mon - Sat: 9am - 7pm",
+    "copyright": "© {{year}} CASASHOP Tunisia. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "categories": {
+    "salon": "Living Room",
+    "salle-a-manger": "Dining Room",
+    "chambre": "Bedroom",
+    "eclairage": "Lighting",
+    "decoration": "Décor"
+  },
+  "collections": {
+    "milano": "Contemporary Italian design",
+    "torino": "Classic elegance",
+    "eleganza": "Refined luxury",
+    "nordic": "Scandinavian simplicity",
+    "royal": "Golden opulence",
+    "artisan": "Handmade with love"
+  },
+  "product": {
+    "badgeNew": "New",
+    "badgeSale": "Sale",
+    "addToCart": "Add to cart",
+    "notFound": "Product not found",
+    "backToShop": "Back to shop",
+    "reviewsCount": "({{count}} reviews)",
+    "features": "Features:",
+    "shipping": "Shipping",
+    "shippingNote": "Free from 500 DT",
+    "warranty": "Warranty",
+    "warrantyNote": "5 years",
+    "returns": "Returns",
+    "returnsNote": "30 days",
+    "related": "Related Products",
+    "toastAdded": "Added to cart!",
+    "toastAddedDesc": "{{qty}}x {{name}} added to your cart."
+  },
+  "products": {
+    "1": {
+      "name": "Milano Modular Sofa",
+      "description": "An elegant modular sofa that combines comfort and contemporary design. Perfect for large living spaces.",
+      "features": ["Premium fabric", "Solid wood frame", "Removable cushion covers", "5-year warranty"]
+    },
+    "2": {
+      "name": "Torino Accent Chair",
+      "description": "Accent chair with a modern curved design. A perfect addition to any elegant interior.",
+      "features": ["Soft velvet", "Walnut legs", "Ergonomic seat", "Scandinavian design"]
+    },
+    "3": {
+      "name": "Eleganza Dining Table",
+      "description": "Solid wood dining table with a sculpted base. An artisanal masterpiece for family meals.",
+      "features": ["Solid oak wood", "Matte finish", "Seats 8 people", "Chairs included"]
+    },
+    "4": {
+      "name": "Salone Queen Bed",
+      "description": "Queen bed with a tufted headboard. Ultimate comfort for perfect nights of sleep.",
+      "features": ["Tufted headboard", "Sturdy frame", "Box spring compatible", "Contemporary design"]
+    },
+    "5": {
+      "name": "Lumina Table Lamp",
+      "description": "Elegant table lamp with a gold base and cream fabric shade.",
+      "features": ["Brass base", "Linen shade", "Dimmer included", "LED compatible"]
+    },
+    "6": {
+      "name": "Terracotta Vase Set",
+      "description": "Set of handmade ceramic vases. Perfect for adding a natural touch to your interior.",
+      "features": ["Artisan ceramic", "Set of 5 pieces", "Water resistant", "Unique design"]
+    },
+    "7": {
+      "name": "Nordic Console",
+      "description": "Elegant oak console with storage drawers. Clean Scandinavian design.",
+      "features": ["Natural oak", "4 drawers", "Natural oil finish", "Minimalist style"]
+    },
+    "8": {
+      "name": "Royal Gold Mirror",
+      "description": "Round wall mirror with an elegant gold frame. A perfect accent for any space.",
+      "features": ["Gold metal frame", "High-quality glass", "Hardware included", "80cm diameter"]
+    },
+    "9": {
+      "name": "Marble Coffee Table",
+      "description": "Coffee table with a veined white marble top and brushed brass base.",
+      "features": ["Natural marble", "Brass base", "Contemporary design", "Weight: 45kg"]
+    },
+    "10": {
+      "name": "Velvet Cushion Set",
+      "description": "Set of decorative velvet cushions in warm terracotta and beige tones.",
+      "features": ["Premium velvet", "Set of 3 pieces", "Removable covers", "Machine washable"]
+    }
+  },
+  "home": {
+    "heroAlt": "CASASHOP Living Room",
+    "welcome": "Welcome to CASASHOP",
+    "title1": "Pure Comfort,",
+    "title2": "Elegant Design",
+    "subtitle": "Discover our exclusive collection of furniture and décor to transform your home into a refined living space.",
+    "ctaCollection": "Discover the Collection",
+    "ctaStory": "Our Story",
+    "features": {
+      "delivery": {
+        "title": "Free Delivery",
+        "description": "On all orders over 500 DT"
+      },
+      "warranty": {
+        "title": "5-Year Warranty",
+        "description": "Full protection on all our furniture"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Customer assistance available anytime"
+      },
+      "returns": {
+        "title": "30-Day Returns",
+        "description": "Change your mind easily after delivery"
+      }
+    },
+    "marquee": {
+      "items": [
+        "Delivery in Tunis",
+        "Italian design",
+        "Premium quality",
+        "Showroom open",
+        "Cash on delivery",
+        "New Milano collection"
+      ]
+    },
+    "packeryShop": "Shop now",
+    "deal": {
+      "badge": "Limited offer",
+      "eyebrow": "Deal of the moment",
+      "subtitle": "Grab an exceptional price before the countdown ends.",
+      "cta": "Shop now",
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Min",
+      "seconds": "Sec"
+    },
+    "lookbook": {
+      "eyebrow": "Lookbook",
+      "title": "Style your living room",
+      "subtitle": "Hover the hotspots to discover each piece in the scene and shop instantly."
+    },
+    "bestsellers": {
+      "eyebrow": "Trending",
+      "title": "Best sellers"
+    },
+    "brandStory": {
+      "title": "The CASASHOP craft",
+      "body": "For over a decade we have selected furniture that blends comfort, craftsmanship and contemporary elegance for Tunisian homes.",
+      "years": "Years of experience",
+      "pointa": "Noble materials and refined finishes",
+      "pointb": "Design advice in our Tunis showroom",
+      "pointc": "Careful delivery and installation",
+      "cta": "Our story"
+    },
+    "brandLogos": "Our signature collections",
+    "testimonials": {
+      "eyebrow": "Trusted by many",
+      "title": "What our clients say",
+      "items": [
+        {
+          "quote": "The Milano sofa transformed our living room. Outstanding quality and flawless delivery.",
+          "name": "Amira Ben Ali",
+          "role": "Customer — Tunis"
+        },
+        {
+          "quote": "Real advice in-store, elegant pieces and excellent after-sales support.",
+          "name": "Karim Trabelsi",
+          "role": "Customer — La Marsa"
+        },
+        {
+          "quote": "Italian design, perfect finishes. CASASHOP is now our go-to for décor.",
+          "name": "Sarra Mansouri",
+          "role": "Customer — Sousse"
+        }
+      ]
+    },
+    "instagram": {
+      "eyebrow": "@casashop",
+      "title": "Shop the feed",
+      "subtitle": "Get inspired by our pieces in real spaces and click to find them in the shop."
+    },
+    "newsletter": {
+      "eyebrow": "Newsletter",
+      "title": "Get new arrivals first",
+      "subtitle": "Exclusive offers, décor tips and collection launches — straight to your inbox.",
+      "placeholder": "Your email",
+      "cta": "Subscribe",
+      "success": "Thank you! You are subscribed."
+    },
+    "exploreCategory": "Explore by Category",
+    "ourCollections": "Our Collections",
+    "viewAll": "View All",
+    "featuredProducts": "Featured Products",
+    "newArrivals": "New Arrivals",
+    "viewAllProducts": "View All",
+    "ctaTitle": "Transform Your Interior",
+    "ctaSubtitle": "Visit our showroom in Tunis to discover our full collection and get personalized advice from our design experts.",
+    "ctaButton": "Contact Us",
+    "googleReviews": "Google Reviews",
+    "reviewsTitle": "Your Feedback Matters! ⭐",
+    "reviewsBody": "Had a great experience at <brand>CASASHOP</brand>? We would love your review! Your feedback helps us improve and helps others discover quality furniture they will love.",
+    "reviewsNote": "It only takes 30 seconds to share your experience. Thank you for your support! 🙏",
+    "reviewBullet1": "✓ Help others find beautiful furniture",
+    "reviewBullet2": "✓ Support a local business",
+    "reviewBullet3": "✓ Takes only 30 seconds",
+    "writeReview": "Write a Google Review",
+    "redirectNote": "You will be redirected to Google to leave your review securely"
+  },
+  "shop": {
+    "title": "Shop",
+    "subtitle": "Explore our complete collection of carefully selected furniture and décor to elevate your interior.",
+    "filters": "Filters",
+    "categories": "Categories",
+    "allProducts": "All products",
+    "productCount": "{{count}} products",
+    "sortFeatured": "Featured",
+    "sortNewest": "Newest",
+    "sortPriceLow": "Price: Low to High",
+    "sortPriceHigh": "Price: High to Low",
+    "sortRating": "Top rated",
+    "empty": "No products found in this category."
+  },
+  "collectionsPage": {
+    "title": "Collections",
+    "subtitle": "Discover our exclusive collections, each telling a unique story of design and craftsmanship.",
+    "productCount": "{{count}} products",
+    "featuredEyebrow": "Featured Collection",
+    "featuredTitle": "Milano Collection",
+    "featuredDescription": "Our flagship collection inspired by contemporary Italian design. Combining elegance and functionality for a refined interior.",
+    "viewAllProducts": "View All Products"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Visit our store in Tunis to discover our furniture in person",
+    "mapTitle": "CASASHOP Location",
+    "storeName": "CASASHOP Tunisia",
+    "addressLabel": "Address",
+    "address": "Tunis 2046, Tunisia",
+    "phoneLabel": "Phone",
+    "hoursLabel": "Hours",
+    "hours": "Mon - Sat: 9am - 7pm",
+    "getDirections": "Get Directions",
+    "viewOnMaps": "View on Google Maps",
+    "formTitle": "Send Us a Message",
+    "lastName": "Last Name",
+    "firstName": "First Name",
+    "email": "Email",
+    "phone": "Phone",
+    "subject": "Subject",
+    "message": "Message",
+    "lastNamePlaceholder": "Your last name",
+    "firstNamePlaceholder": "Your first name",
+    "emailPlaceholder": "your@email.com",
+    "phonePlaceholder": "+216 XX XXX XXX",
+    "messagePlaceholder": "How can we help you?",
+    "selectSubject": "Select a subject",
+    "subjectInfo": "Information request",
+    "subjectQuote": "Quote request",
+    "subjectOrder": "Order tracking",
+    "subjectComplaint": "Complaint",
+    "subjectOther": "Other",
+    "submit": "Send Message",
+    "followUs": "Follow us on social media",
+    "toastTitle": "Message sent!",
+    "toastDesc": "We will get back to you as soon as possible.",
+    "reviewsTitle": "Your Feedback Matters! ⭐",
+    "reviewsBody": "Share your experience with CASASHOP and help others discover our quality furniture.",
+    "writeReview": "Write a Google Review"
+  },
+  "about": {
+    "heroAlt": "CASASHOP Showroom",
+    "heroTitle": "Our Story",
+    "heroSubtitle": "For over 10 years, CASASHOP has been transforming Tunisian interiors",
+    "eyebrow": "About CASASHOP",
+    "title": "Creating Exceptional Living Spaces",
+    "p1": "Founded in Tunis, CASASHOP was born from a deep passion for interior design and quality craftsmanship. Our mission is simple: help every Tunisian family create a living space that reflects their personality and lifestyle.",
+    "p2": "Our team of passionate designers travels the world in search of the most inspiring trends and the most talented artisans. Every piece in our collection is carefully selected for its exceptional design, craftsmanship, and durability.",
+    "p3": "Whether you are furnishing your first home or refreshing your existing interior, our Tunis showroom offers a unique immersive experience where you can touch, feel, and imagine every piece in your own space.",
+    "interiorAlt": "CASASHOP Interior",
+    "yearsExcellence": "Years of Excellence",
+    "stats": {
+      "experience": "Years of Experience",
+      "clients": "Happy Customers",
+      "products": "Products",
+      "rating": "Google Rating"
+    },
+    "valuesEyebrow": "Our Values",
+    "valuesTitle": "What Sets Us Apart",
+    "values": {
+      "quality": {
+        "title": "Premium Quality",
+        "description": "We select only the finest materials and work with talented artisans to create lasting pieces."
+      },
+      "service": {
+        "title": "Personalized Service",
+        "description": "Our design experts are here to guide you in creating your ideal interior."
+      },
+      "passion": {
+        "title": "Passion for Design",
+        "description": "Every piece in our collection is chosen with love for its unique aesthetic and timeless design."
+      },
+      "sustainability": {
+        "title": "Sustainable Commitment",
+        "description": "We prioritize responsible practices and environmentally respectful materials."
+      }
+    },
+    "visitTitle": "Visit Our Showroom",
+    "visitBody": "Come discover our collection in person at our Tunis showroom. Our team will be delighted to welcome you and guide you through your interior project.",
+    "address": "Tunis 2046, Tunisia",
+    "hours": "Mon - Sat: 9am - 7pm",
+    "mapTitle": "CASASHOP Location"
+  },
+  "cart": {
+    "emptyTitle": "Your cart is empty",
+    "emptySubtitle": "Discover our collection and add your favorite items.",
+    "discoverShop": "Discover the Shop",
+    "continueShopping": "Continue shopping",
+    "title": "Your Cart",
+    "checkoutTitle": "Billing Details",
+    "lastName": "Last Name",
+    "firstName": "First Name",
+    "phone": "Phone",
+    "address": "Delivery Address",
+    "city": "City",
+    "postalCode": "Postal Code",
+    "lastNamePlaceholder": "Your last name",
+    "firstNamePlaceholder": "Your first name",
+    "phonePlaceholder": "+216 XX XXX XXX",
+    "addressPlaceholder": "Delivery address",
+    "cityPlaceholder": "City",
+    "postalCodePlaceholder": "Postal code",
+    "products": "Products",
+    "subtotal": "Subtotal",
+    "total": "Total to pay",
+    "paymentCod": "Cash on Delivery",
+    "proceed": "Proceed to Payment",
+    "placeOrder": "Place Order",
+    "backToCart": "Back to cart",
+    "toastTitle": "Order placed successfully!",
+    "toastDesc": "You will receive a confirmation SMS shortly."
+  },
+  "notFound": {
+    "message": "Oops! Page not found",
+    "home": "Return to Home"
+  },
+  "floating": {
+    "open": "Open contact options",
+    "close": "Close",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "whatsapp": "WhatsApp",
+    "call": "Call"
+  }
+}

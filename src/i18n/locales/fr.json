@@ -1,0 +1,379 @@
+{
+  "common": {
+    "currency": "DT",
+    "brand": "CASASHOP"
+  },
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "collections": "Collections",
+    "about": "À Propos",
+    "contact": "Contact"
+  },
+  "header": {
+    "location": "Tunis, Tunisie",
+    "reviews": "4.2 (32 avis)",
+    "searchPlaceholder": "Rechercher des produits...",
+    "languageLabel": "Langue"
+  },
+  "footer": {
+    "tagline": "Votre destination pour un mobilier élégant et des objets de décoration qui transforment votre maison en un espace de vie raffiné.",
+    "quickLinks": "Liens Rapides",
+    "categories": "Catégories",
+    "contact": "Contact",
+    "address": "Tunis 2046, Tunisie",
+    "hours": "Lun - Sam: 9h - 19h",
+    "copyright": "© {{year}} CASASHOP Tunisia. Tous droits réservés.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales"
+  },
+  "categories": {
+    "salon": "Salon",
+    "salle-a-manger": "Salle à Manger",
+    "chambre": "Chambre",
+    "eclairage": "Éclairage",
+    "decoration": "Décoration"
+  },
+  "collections": {
+    "milano": "Design italien contemporain",
+    "torino": "Élégance classique",
+    "eleganza": "Luxe raffiné",
+    "nordic": "Simplicité scandinave",
+    "royal": "Opulence dorée",
+    "artisan": "Fait main avec amour"
+  },
+  "product": {
+    "badgeNew": "Nouveau",
+    "badgeSale": "Promo",
+    "addToCart": "Ajouter au panier",
+    "notFound": "Produit non trouvé",
+    "backToShop": "Retour à la boutique",
+    "reviewsCount": "({{count}} avis)",
+    "features": "Caractéristiques:",
+    "shipping": "Livraison",
+    "shippingNote": "Gratuite dès 500 DT",
+    "warranty": "Garantie",
+    "warrantyNote": "5 ans",
+    "returns": "Retour",
+    "returnsNote": "30 jours",
+    "related": "Produits Similaires",
+    "toastAdded": "Ajouté au panier!",
+    "toastAddedDesc": "{{qty}}x {{name}} ajouté à votre panier."
+  },
+  "products": {
+    "1": {
+      "name": "Canapé Modulaire Milano",
+      "description": "Un canapé modulaire élégant qui allie confort et design contemporain. Parfait pour les grands espaces de vie.",
+      "features": ["Tissu premium", "Structure en bois massif", "Coussins déhoussables", "Garantie 5 ans"]
+    },
+    "2": {
+      "name": "Fauteuil Accent Torino",
+      "description": "Fauteuil accent avec design courbé moderne. Un ajout parfait pour tout intérieur élégant.",
+      "features": ["Velours doux", "Pieds en noyer", "Assise ergonomique", "Design scandinave"]
+    },
+    "3": {
+      "name": "Table à Manger Eleganza",
+      "description": "Table à manger en bois massif avec base sculptée. Un chef-d'œuvre artisanal pour vos repas en famille.",
+      "features": ["Bois de chêne massif", "Finition mate", "Capacité 8 personnes", "Livré avec chaises"]
+    },
+    "4": {
+      "name": "Lit Queen Salone",
+      "description": "Lit queen avec tête de lit capitonnée. Confort ultime pour des nuits de sommeil parfaites.",
+      "features": ["Tête de lit capitonnée", "Cadre robuste", "Compatible sommier", "Design contemporain"]
+    },
+    "5": {
+      "name": "Lampe de Table Lumina",
+      "description": "Lampe de table élégante avec base dorée et abat-jour en tissu crème.",
+      "features": ["Base en laiton", "Abat-jour en lin", "Variateur inclus", "LED compatible"]
+    },
+    "6": {
+      "name": "Set Vases Terracotta",
+      "description": "Ensemble de vases en céramique faits main. Parfaits pour ajouter une touche naturelle à votre intérieur.",
+      "features": ["Céramique artisanale", "Set de 5 pièces", "Résistant à l'eau", "Design unique"]
+    },
+    "7": {
+      "name": "Console Nordique",
+      "description": "Console élégante en chêne avec tiroirs de rangement. Design scandinave épuré.",
+      "features": ["Chêne naturel", "4 tiroirs", "Finition huile naturelle", "Style minimaliste"]
+    },
+    "8": {
+      "name": "Miroir Doré Royal",
+      "description": "Miroir mural rond avec cadre doré élégant. Un accent parfait pour tout espace.",
+      "features": ["Cadre en métal doré", "Verre haute qualité", "Fixations incluses", "Diamètre 80cm"]
+    },
+    "9": {
+      "name": "Table Basse Marbre",
+      "description": "Table basse avec plateau en marbre blanc veiné et base en laiton brossé.",
+      "features": ["Marbre naturel", "Base en laiton", "Design contemporain", "Poids: 45kg"]
+    },
+    "10": {
+      "name": "Set Coussins Velours",
+      "description": "Ensemble de coussins décoratifs en velours dans des tons chauds de terracotta et beige.",
+      "features": ["Velours premium", "Set de 3 pièces", "Déhoussables", "Lavable en machine"]
+    }
+  },
+  "home": {
+    "heroAlt": "Salon CASASHOP",
+    "welcome": "Bienvenue chez CASASHOP",
+    "title1": "Confort Pur,",
+    "title2": "Design Élégant",
+    "subtitle": "Découvrez notre collection exclusive de meubles et d'objets de décoration pour transformer votre intérieur en un espace de vie raffiné.",
+    "ctaCollection": "Découvrir la Collection",
+    "ctaStory": "Notre Histoire",
+    "features": {
+      "delivery": {
+        "title": "Livraison Gratuite",
+        "description": "Sur toutes les commandes de plus de 500 DT"
+      },
+      "warranty": {
+        "title": "Garantie 5 Ans",
+        "description": "Protection complète sur tous nos meubles"
+      },
+      "support": {
+        "title": "Support 24/7",
+        "description": "Assistance client disponible à tout moment"
+      },
+      "returns": {
+        "title": "Retours 30 Jours",
+        "description": "Changez d'avis facilement après réception"
+      }
+    },
+    "marquee": {
+      "items": [
+        "Livraison à Tunis",
+        "Design italien",
+        "Qualité premium",
+        "Showroom ouvert",
+        "Paiement à la livraison",
+        "Nouvelle collection Milano"
+      ]
+    },
+    "packeryShop": "Découvrir",
+    "deal": {
+      "badge": "Offre limitée",
+      "eyebrow": "Deal du moment",
+      "subtitle": "Profitez d'un prix exceptionnel avant la fin du compte à rebours.",
+      "cta": "Acheter maintenant",
+      "days": "Jours",
+      "hours": "Heures",
+      "minutes": "Min",
+      "seconds": "Sec"
+    },
+    "lookbook": {
+      "eyebrow": "Lookbook",
+      "title": "Composez votre salon",
+      "subtitle": "Survolez les points pour découvrir les pièces de la scène et shoppez directement."
+    },
+    "bestsellers": {
+      "eyebrow": "Tendances",
+      "title": "Meilleures ventes"
+    },
+    "brandStory": {
+      "title": "Le savoir-faire CASASHOP",
+      "body": "Depuis plus d'une décennie, nous sélectionnons des meubles qui allient confort, artisanat et élégance contemporaine pour les intérieurs tunisiens.",
+      "years": "Ans d'expérience",
+      "pointa": "Matériaux nobles et finitions soignées",
+      "pointb": "Conseil design en showroom à Tunis",
+      "pointc": "Livraison et installation soignées",
+      "cta": "Notre histoire"
+    },
+    "brandLogos": "Nos collections signature",
+    "testimonials": {
+      "eyebrow": "Ils nous font confiance",
+      "title": "Ce que disent nos clients",
+      "items": [
+        {
+          "quote": "Le canapé Milano a transformé notre salon. Qualité exceptionnelle et livraison impeccable.",
+          "name": "Amira Ben Ali",
+          "role": "Cliente — Tunis"
+        },
+        {
+          "quote": "Un vrai conseil en magasin, des pièces élégantes et un suivi après-vente au top.",
+          "name": "Karim Trabelsi",
+          "role": "Client — La Marsa"
+        },
+        {
+          "quote": "Design italien, finitions parfaites. CASASHOP est devenu notre référence déco.",
+          "name": "Sarra Mansouri",
+          "role": "Cliente — Sousse"
+        }
+      ]
+    },
+    "instagram": {
+      "eyebrow": "@casashop",
+      "title": "Shop the feed",
+      "subtitle": "Inspirez-vous de nos pièces en situation et cliquez pour les retrouver en boutique."
+    },
+    "newsletter": {
+      "eyebrow": "Newsletter",
+      "title": "Recevez nos nouveautés en avant-première",
+      "subtitle": "Offres exclusives, tips déco et lancements de collection — directement dans votre boîte mail.",
+      "placeholder": "Votre e-mail",
+      "cta": "S'inscrire",
+      "success": "Merci ! Vous êtes bien inscrit(e)."
+    },
+    "exploreCategory": "Explorer par Catégorie",
+    "ourCollections": "Nos Collections",
+    "viewAll": "Voir Toutes",
+    "featuredProducts": "Produits Vedettes",
+    "newArrivals": "Nouveautés",
+    "viewAllProducts": "Voir Tout",
+    "ctaTitle": "Transformez Votre Intérieur",
+    "ctaSubtitle": "Visitez notre showroom à Tunis pour découvrir notre collection complète et bénéficier de conseils personnalisés de nos experts en design.",
+    "ctaButton": "Nous Contacter",
+    "googleReviews": "Google Reviews",
+    "reviewsTitle": "Votre Avis Nous Importe! ⭐",
+    "reviewsBody": "Vous avez eu une excellente expérience chez <brand>CASASHOP</brand>? Nous aimerions avoir votre avis! Votre retour nous aide à nous améliorer et aide les autres à découvrir des meubles de qualité qu'ils peuvent apprécier.",
+    "reviewsNote": "Il ne faut que 30 secondes pour partager votre expérience. Merci pour votre soutien! 🙏",
+    "reviewBullet1": "✓ Aider les autres à trouver de beaux meubles",
+    "reviewBullet2": "✓ Soutenir une entreprise locale",
+    "reviewBullet3": "✓ Prend seulement 30 secondes",
+    "writeReview": "Écrire un Avis sur Google",
+    "redirectNote": "Vous serez redirigé vers Google pour laisser votre avis en toute sécurité"
+  },
+  "shop": {
+    "title": "Boutique",
+    "subtitle": "Explorez notre collection complète de meubles et d'objets de décoration soigneusement sélectionnés pour sublimer votre intérieur.",
+    "filters": "Filtres",
+    "categories": "Catégories",
+    "allProducts": "Tous les produits",
+    "productCount": "{{count}} produits",
+    "sortFeatured": "En vedette",
+    "sortNewest": "Nouveautés",
+    "sortPriceLow": "Prix croissant",
+    "sortPriceHigh": "Prix décroissant",
+    "sortRating": "Meilleures notes",
+    "empty": "Aucun produit trouvé dans cette catégorie."
+  },
+  "collectionsPage": {
+    "title": "Collections",
+    "subtitle": "Découvrez nos collections exclusives, chacune racontant une histoire unique de design et d'artisanat.",
+    "productCount": "{{count}} produits",
+    "featuredEyebrow": "Collection Vedette",
+    "featuredTitle": "Milano Collection",
+    "featuredDescription": "Notre collection phare inspirée du design italien contemporain. Alliant élégance et fonctionnalité pour un intérieur raffiné.",
+    "viewAllProducts": "Voir Tous les Produits"
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "subtitle": "Visitez notre boutique à Tunis pour découvrir nos meubles en personne",
+    "mapTitle": "Emplacement CASASHOP",
+    "storeName": "CASASHOP Tunisia",
+    "addressLabel": "Adresse",
+    "address": "Tunis 2046, Tunisie",
+    "phoneLabel": "Téléphone",
+    "hoursLabel": "Horaires",
+    "hours": "Lun - Sam: 9h - 19h",
+    "getDirections": "Obtenir l'itinéraire",
+    "viewOnMaps": "Voir sur Google Maps",
+    "formTitle": "Envoyez-nous un Message",
+    "lastName": "Nom",
+    "firstName": "Prénom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "subject": "Sujet",
+    "message": "Message",
+    "lastNamePlaceholder": "Votre nom",
+    "firstNamePlaceholder": "Votre prénom",
+    "emailPlaceholder": "votre@email.com",
+    "phonePlaceholder": "+216 XX XXX XXX",
+    "messagePlaceholder": "Comment pouvons-nous vous aider?",
+    "selectSubject": "Sélectionnez un sujet",
+    "subjectInfo": "Demande d'information",
+    "subjectQuote": "Demande de devis",
+    "subjectOrder": "Suivi de commande",
+    "subjectComplaint": "Réclamation",
+    "subjectOther": "Autre",
+    "submit": "Envoyer le Message",
+    "followUs": "Suivez-nous sur les réseaux sociaux",
+    "toastTitle": "Message envoyé!",
+    "toastDesc": "Nous vous répondrons dans les plus brefs délais.",
+    "reviewsTitle": "Votre Avis Nous Importe! ⭐",
+    "reviewsBody": "Partagez votre expérience avec CASASHOP et aidez les autres à découvrir nos meubles de qualité.",
+    "writeReview": "Écrire un Avis sur Google"
+  },
+  "about": {
+    "heroAlt": "Showroom CASASHOP",
+    "heroTitle": "Notre Histoire",
+    "heroSubtitle": "Depuis plus de 10 ans, CASASHOP transforme les intérieurs tunisiens",
+    "eyebrow": "À Propos de CASASHOP",
+    "title": "Créer des Espaces de Vie Exceptionnels",
+    "p1": "Fondée à Tunis, CASASHOP est née d'une passion profonde pour le design d'intérieur et l'artisanat de qualité. Notre mission est simple : aider chaque famille tunisienne à créer un espace de vie qui reflète leur personnalité et leur style de vie.",
+    "p2": "Notre équipe de designers passionnés parcourt le monde à la recherche des tendances les plus inspirantes et des artisans les plus talentueux. Chaque pièce de notre collection est sélectionnée avec soin pour son design exceptionnel, sa qualité de fabrication et sa durabilité.",
+    "p3": "Que vous cherchiez à meubler votre première maison ou à renouveler votre intérieur existant, notre showroom à Tunis vous offre une expérience immersive unique où vous pouvez toucher, sentir et imaginer chaque pièce dans votre propre espace.",
+    "interiorAlt": "Intérieur CASASHOP",
+    "yearsExcellence": "Années d'Excellence",
+    "stats": {
+      "experience": "Années d'Expérience",
+      "clients": "Clients Satisfaits",
+      "products": "Produits",
+      "rating": "Note Google"
+    },
+    "valuesEyebrow": "Nos Valeurs",
+    "valuesTitle": "Ce Qui Nous Distingue",
+    "values": {
+      "quality": {
+        "title": "Qualité Premium",
+        "description": "Nous sélectionnons uniquement les meilleurs matériaux et collaborons avec des artisans talentueux pour créer des pièces durables."
+      },
+      "service": {
+        "title": "Service Personnalisé",
+        "description": "Notre équipe d'experts en design est à votre écoute pour vous accompagner dans la création de votre intérieur idéal."
+      },
+      "passion": {
+        "title": "Passion du Design",
+        "description": "Chaque pièce de notre collection est choisie avec amour pour son esthétique unique et son design intemporel."
+      },
+      "sustainability": {
+        "title": "Engagement Durable",
+        "description": "Nous privilégions des pratiques responsables et des matériaux respectueux de l'environnement."
+      }
+    },
+    "visitTitle": "Visitez Notre Showroom",
+    "visitBody": "Venez découvrir notre collection en personne dans notre showroom à Tunis. Notre équipe se fera un plaisir de vous accueillir et de vous guider dans votre projet d'aménagement.",
+    "address": "Tunis 2046, Tunisie",
+    "hours": "Lun - Sam: 9h - 19h",
+    "mapTitle": "Emplacement CASASHOP"
+  },
+  "cart": {
+    "emptyTitle": "Votre panier est vide",
+    "emptySubtitle": "Découvrez notre collection et ajoutez vos articles préférés.",
+    "discoverShop": "Découvrir la Boutique",
+    "continueShopping": "Continuer mes achats",
+    "title": "Votre Panier",
+    "checkoutTitle": "Détails de facturation",
+    "lastName": "Nom",
+    "firstName": "Prénom",
+    "phone": "Téléphone",
+    "address": "Adresse de livraison",
+    "city": "Ville",
+    "postalCode": "Code Postal",
+    "lastNamePlaceholder": "Votre nom",
+    "firstNamePlaceholder": "Votre prénom",
+    "phonePlaceholder": "+216 XX XXX XXX",
+    "addressPlaceholder": "Adresse de livraison",
+    "cityPlaceholder": "Ville",
+    "postalCodePlaceholder": "Code postal",
+    "products": "Produits",
+    "subtotal": "Sous-total",
+    "total": "Total à payer",
+    "paymentCod": "Paiement À La Livraison",
+    "proceed": "Procéder au Paiement",
+    "placeOrder": "Passer la Commande",
+    "backToCart": "Retour au panier",
+    "toastTitle": "Commande passée avec succès!",
+    "toastDesc": "Vous recevrez un SMS de confirmation sous peu."
+  },
+  "notFound": {
+    "message": "Oups ! Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "floating": {
+    "open": "Ouvrir les options de contact",
+    "close": "Fermer",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "whatsapp": "WhatsApp",
+    "call": "Appeler"
+  }
+}
