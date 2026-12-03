@@ -3,8 +3,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Phone, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-const PHONE = "+21620806000";
-const WHATSAPP_URL = `https://wa.me/21620806000`;
+const PHONE = "+21652271887";
+const WHATSAPP_URL = `https://wa.me/21652271887`;
 const FACEBOOK_URL = "https://facebook.com";
 const INSTAGRAM_URL = "https://instagram.com";
 

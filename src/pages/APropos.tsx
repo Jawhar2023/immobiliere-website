@@ -38,10 +38,10 @@ const APropos = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-center text-primary-foreground"
           >
-            <h1 className="text-4xl md:text-6xl font-display font-bold mb-4">
+            <h1 className="mb-4 font-display text-5xl font-bold md:text-7xl">
               {t("about.heroTitle")}
             </h1>
-            <p className="text-xl text-primary-foreground/80 max-w-2xl mx-auto px-4">
+            <p className="mx-auto max-w-2xl px-4 text-xl text-primary-foreground/80 md:text-2xl">
               {t("about.heroSubtitle")}
             </p>
           </motion.div>
@@ -58,10 +58,10 @@ const APropos = () => {
               viewport={{ once: true }}
             >
               <p className="text-accent font-medium mb-4">{t("about.eyebrow")}</p>
-              <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-6">
+              <h2 className="mb-6 font-display text-3xl font-bold text-foreground md:text-5xl">
                 {t("about.title")}
               </h2>
-              <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <div className="space-y-4 text-base leading-relaxed text-muted-foreground md:text-lg">
                 <p>{t("about.p1")}</p>
                 <p>{t("about.p2")}</p>
                 <p>{t("about.p3")}</p>
@@ -185,8 +185,8 @@ const APropos = () => {
                 </div>
                 <div className="flex items-center gap-4">
                   <Phone className="w-6 h-6" />
-                  <a href="tel:+21620806000" className="hover:underline">
-                    +216 20 806 000
+                  <a href="tel:+21652271887" className="hover:underline">
+                    +216 52 271 887
                   </a>
                 </div>
               </div>

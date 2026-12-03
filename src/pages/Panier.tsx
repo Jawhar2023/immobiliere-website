@@ -103,7 +103,7 @@ const Panier = () => {
 
       <section className="section-padding">
         <div className="container-custom">
-          <h1 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-8">
+          <h1 className="mb-8 font-display text-4xl font-bold text-foreground md:text-5xl">
             {isCheckout ? t("cart.checkoutTitle") : t("cart.title")}
           </h1>
 
@@ -295,7 +295,7 @@ const Panier = () => {
             {/* Order Summary */}
             <div className="lg:col-span-1">
               <div className="sticky top-28 bg-card rounded-xl border border-border p-6">
-                <h2 className="text-xl font-display font-bold text-foreground mb-6">
+                <h2 className="mb-6 font-display text-2xl font-bold text-foreground md:text-3xl">
                   {t("cart.products")}
                 </h2>
 

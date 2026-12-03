@@ -35,7 +35,7 @@ const Index = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="text-primary-foreground/90 text-lg mb-4"
+              className="mb-4 text-xl text-primary-foreground/90 md:text-2xl"
             >
               {t("home.welcome")}
             </motion.p>
@@ -43,7 +43,7 @@ const Index = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
-              className="text-5xl md:text-7xl font-display font-bold text-primary-foreground mb-6 leading-tight"
+              className="mb-6 font-display text-5xl font-bold leading-tight text-primary-foreground md:text-7xl lg:text-8xl"
             >
               {t("home.title1")}
               <br />
@@ -53,7 +53,7 @@ const Index = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.7 }}
-              className="text-primary-foreground/80 text-lg mb-8 max-w-lg"
+              className="mb-8 max-w-xl text-lg text-primary-foreground/80 md:text-xl md:leading-8"
             >
               {t("home.subtitle")}
             </motion.p>
@@ -67,17 +67,17 @@ const Index = () => {
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="px-8 py-4 bg-primary-foreground text-primary font-medium rounded-full flex items-center gap-2 hover:bg-primary-foreground/90 transition-colors"
+                  className="flex items-center gap-2 rounded-full bg-primary-foreground px-9 py-4 text-lg font-semibold text-primary transition-colors hover:bg-primary-foreground/90"
                 >
                   {t("home.ctaCollection")}
-                  <ArrowRight className="w-5 h-5 rtl:rotate-180" />
+                  <ArrowRight className="h-5 w-5 rtl:rotate-180" />
                 </motion.button>
               </Link>
               <Link to="/a-propos">
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="px-8 py-4 btn-outline-light rounded-full"
+                  className="btn-outline-light rounded-full px-9 py-4 text-lg font-semibold"
                 >
                   {t("home.ctaStory")}
                 </motion.button>
@@ -118,10 +118,10 @@ const Index = () => {
             className="flex flex-col md:flex-row md:items-end justify-between mb-12"
           >
             <div>
-              <p className="text-accent font-medium mb-2 uppercase tracking-[0.18em] text-sm">
+              <p className="mb-2 text-base font-medium uppercase tracking-[0.18em] text-accent md:text-lg">
                 {t("home.featuredProducts")}
               </p>
-              <h2 className="text-3xl md:text-5xl font-display font-bold text-foreground">
+              <h2 className="font-display text-4xl font-bold text-foreground md:text-5xl lg:text-6xl">
                 {t("home.newArrivals")}
               </h2>
             </div>
@@ -134,9 +134,9 @@ const Index = () => {
             </Link>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 md:gap-8">
             {featuredProducts.map((product, index) => (
-              <ProductCard key={product.id} product={product} index={index} />
+              <ProductCard key={product.id} product={product} index={index} variant="classic" />
             ))}
           </div>
         </div>
@@ -160,17 +160,17 @@ const Index = () => {
             viewport={{ once: true }}
             className="max-w-3xl mx-auto"
           >
-            <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">
+            <h2 className="mb-6 font-display text-4xl font-bold md:text-5xl lg:text-6xl">
               {t("home.ctaTitle")}
             </h2>
-            <p className="text-xl text-primary-foreground/80 mb-8">
+            <p className="mb-8 text-xl text-primary-foreground/80 md:text-2xl">
               {t("home.ctaSubtitle")}
             </p>
             <Link to="/contact">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="px-8 py-4 bg-primary-foreground text-primary font-medium rounded-full"
+                className="rounded-full bg-primary-foreground px-9 py-4 text-lg font-semibold text-primary"
               >
                 {t("home.ctaButton")}
               </motion.button>

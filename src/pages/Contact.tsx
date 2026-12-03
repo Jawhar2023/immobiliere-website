@@ -52,10 +52,10 @@ const Contact = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-center"
           >
-            <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-4">
+            <h1 className="mb-4 font-display text-4xl font-bold text-foreground md:text-6xl">
               {t("contact.title")}
             </h1>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground md:text-xl">
               {t("contact.subtitle")}
             </p>
           </motion.div>
@@ -108,10 +108,10 @@ const Contact = () => {
                     <div>
                       <h3 className="font-medium text-foreground">{t("contact.phoneLabel")}</h3>
                       <a
-                        href="tel:+21620806000"
+                        href="tel:+21652271887"
                         className="text-muted-foreground hover:text-accent transition-colors"
                       >
-                        +216 20 806 000
+                        +216 52 271 887
                       </a>
                     </div>
                   </div>

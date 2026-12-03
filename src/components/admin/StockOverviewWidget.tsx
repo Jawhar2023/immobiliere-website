@@ -26,15 +26,15 @@ export function StockOverviewWidget({
   return (
     <div className="space-y-6">
       <div className="grid gap-4 sm:grid-cols-3">
-        <div className="casashop-admin-card p-5">
+        <div className="admin-card p-5">
           <p className="text-xs uppercase tracking-wider text-muted-foreground">Références</p>
           <p className="mt-1 font-display text-3xl font-bold">{products.length}</p>
         </div>
-        <div className="casashop-admin-card p-5">
+        <div className="admin-card p-5">
           <p className="text-xs uppercase tracking-wider text-muted-foreground">Unités en stock</p>
           <p className="mt-1 font-display text-3xl font-bold">{totalUnits}</p>
         </div>
-        <div className="casashop-admin-card p-5">
+        <div className="admin-card p-5">
           <p className="text-xs uppercase tracking-wider text-muted-foreground">Stock faible (≤3)</p>
           <p className="mt-1 font-display text-3xl font-bold text-amber-500">{low.length}</p>
         </div>
@@ -42,20 +42,20 @@ export function StockOverviewWidget({
 
       <div className="flex items-center justify-between">
         <div>
-          <h3 className="casashop-admin-title">Ajuster le stock</h3>
-          <p className="casashop-admin-subtitle">Modifiez les quantités ou allez au catalogue produits.</p>
+          <h3 className="admin-section-title">Ajuster le stock</h3>
+          <p className="admin-section-subtitle">Modifiez les quantités ou allez au catalogue produits.</p>
         </div>
         <Button
           type="button"
           onClick={onRestock}
-          className="gap-2 bg-primary font-semibold text-on-primary hover:bg-primary/90"
+          className="gap-2 bg-primary font-semibold admin-on-accent hover:bg-primary/90"
         >
           <Plus className="h-4 w-4" />
           Gérer les produits
         </Button>
       </div>
 
-      <div className="overflow-hidden casashop-admin-card">
+      <div className="overflow-hidden admin-card">
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b border-border bg-muted text-left text-muted-foreground">

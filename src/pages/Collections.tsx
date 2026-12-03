@@ -6,18 +6,12 @@ import { useTranslation } from "react-i18next";
 import Layout from "@/components/layout/Layout";
 import { collections, products } from "@/data/products";
 import ProductCard from "@/components/products/ProductCard";
-import livingRoom from "@/assets/categories/living-room.jpg";
-import diningRoom from "@/assets/categories/dining-room.jpg";
-import bedroom from "@/assets/categories/bedroom.jpg";
-import decor from "@/assets/categories/decor.jpg";
 
 const collectionImages: Record<string, string> = {
-  milano: livingRoom,
-  torino: diningRoom,
-  eleganza: bedroom,
-  nordic: decor,
-  royal: livingRoom,
-  artisan: decor,
+  essentiel: "/products/chaises/type-1/01.webp",
+  artisan: "/products/tables/type-1/01.webp",
+  decor: "/products/horloges/1/01.webp",
+  lumiere: "/products/lustres/2/01.webp",
 };
 
 const Collections = () => {
@@ -26,7 +20,6 @@ const Collections = () => {
 
   return (
     <Layout>
-      {/* Page Header */}
       <section className="bg-secondary py-16 md:py-24">
         <div className="container-custom">
           <motion.div
@@ -34,17 +27,16 @@ const Collections = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-center"
           >
-            <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-4">
+            <h1 className="mb-4 font-display text-4xl font-bold text-foreground md:text-6xl">
               {t("collectionsPage.title")}
             </h1>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground md:text-xl">
               {t("collectionsPage.subtitle")}
             </p>
           </motion.div>
         </div>
       </section>
 
-      {/* Collections Grid */}
       <section className="section-padding">
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -52,7 +44,7 @@ const Collections = () => {
               const collectionProducts = products.filter(
                 (p) => p.collection.toLowerCase() === collection.id
               );
-              
+
               return (
                 <motion.div
                   key={collection.id}
@@ -65,18 +57,18 @@ const Collections = () => {
                   className="group"
                 >
                   <Link to={`/boutique?collection=${collection.id}`} className="block">
-                    <div className="relative aspect-[4/3] overflow-hidden rounded-2xl mb-6">
+                    <div className="relative aspect-[4/3] overflow-hidden rounded-2xl mb-6 bg-white">
                       <motion.img
-                        src={collectionImages[collection.id] || livingRoom}
+                        src={collectionImages[collection.id] || collectionImages.essentiel}
                         alt={collection.name}
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-contain p-8"
                         animate={{
                           scale: activeCollection === collection.id ? 1.05 : 1,
                         }}
                         transition={{ duration: 0.6 }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
-                      
+
                       <div className="absolute bottom-0 left-0 right-0 p-6 text-primary-foreground">
                         <h3 className="text-2xl font-display font-bold mb-1">
                           {collection.name}
@@ -88,7 +80,7 @@ const Collections = () => {
                         </p>
                       </div>
                     </div>
-                    
+
                     <div className="flex items-center justify-between">
                       <p className="text-muted-foreground">
                         {t(`collections.${collection.id}`)}
@@ -109,7 +101,6 @@ const Collections = () => {
         </div>
       </section>
 
-      {/* Featured Collection */}
       <section className="section-padding bg-secondary/50">
         <div className="container-custom">
           <motion.div
@@ -129,9 +120,9 @@ const Collections = () => {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 md:gap-8">
             {products.slice(0, 4).map((product, index) => (
-              <ProductCard key={product.id} product={product} index={index} />
+              <ProductCard key={product.id} product={product} index={index} variant="classic" />
             ))}
           </div>
 

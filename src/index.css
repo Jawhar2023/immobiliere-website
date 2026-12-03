@@ -119,7 +119,7 @@
   }
 
   body {
-    @apply bg-background text-foreground font-sans antialiased;
+    @apply bg-background text-foreground font-sans antialiased text-[16px] md:text-[17px];
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -144,12 +144,12 @@
     box-shadow: var(--shadow-lg);
   }
 
-  /* Product card specific */
+  /* Product card (legacy) */
   .product-card {
     @apply bg-card rounded-xl overflow-hidden transition-all duration-500;
     box-shadow: var(--shadow-sm);
   }
-  
+
   .product-card:hover {
     box-shadow: var(--shadow-product);
     @apply -translate-y-1;
@@ -161,6 +161,195 @@
 
   .product-image {
     @apply transition-transform duration-700 ease-out;
+  }
+
+  /* Boutique full-bleed atmosphere */
+  .boutique-page {
+    position: relative;
+    min-height: 100%;
+    background:
+      radial-gradient(ellipse 90% 55% at 10% 0%, hsl(28 40% 88% / 0.7), transparent 55%),
+      radial-gradient(ellipse 70% 50% at 95% 20%, hsl(18 45% 86% / 0.45), transparent 50%),
+      radial-gradient(ellipse 80% 60% at 50% 100%, hsl(35 30% 90% / 0.55), transparent 55%),
+      linear-gradient(180deg, hsl(36 28% 93%) 0%, hsl(32 22% 90%) 45%, hsl(30 20% 88%) 100%);
+  }
+
+  .boutique-page::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    opacity: 0.35;
+    background-image:
+      linear-gradient(hsl(25 20% 30% / 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(25 20% 30% / 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: linear-gradient(180deg, black 0%, black 70%, transparent 100%);
+  }
+
+  .boutique-page__hero {
+    position: relative;
+    z-index: 1;
+    border-bottom: 1px solid hsl(25 20% 20% / 0.08);
+    background: linear-gradient(180deg, hsl(40 30% 97% / 0.55), hsl(35 25% 94% / 0.2));
+    padding: 2.75rem 0 2rem;
+  }
+
+  .boutique-page__hero-inner {
+    @apply mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8;
+  }
+
+  .boutique-page__gallery {
+    position: relative;
+    z-index: 1;
+    @apply mx-auto max-w-[1400px] px-4 pb-16 pt-8 sm:px-6 lg:px-8 lg:pb-24 lg:pt-10;
+  }
+
+  .boutique-page__toolbar {
+    @apply mb-8 flex flex-col gap-4 border-b border-primary/10 pb-6 sm:mb-10 sm:flex-row sm:items-center sm:justify-between;
+  }
+
+  .boutique-chip {
+    @apply border border-primary/10 bg-background/70 px-3.5 py-2 text-sm text-foreground backdrop-blur-sm transition-all;
+  }
+
+  .boutique-chip:hover {
+    @apply border-primary/25 bg-background;
+  }
+
+  .boutique-chip.is-active {
+    @apply border-primary bg-primary text-primary-foreground;
+  }
+
+  .boutique-page__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .boutique-page__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .boutique-page__grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.75rem 1.5rem;
+    }
+  }
+
+  /* Gallery portrait tile */
+  .gallery-piece__frame {
+    position: relative;
+    background: linear-gradient(145deg, hsl(38 25% 86%), hsl(30 18% 80%));
+    padding: 0.65rem;
+    box-shadow:
+      inset 0 1px 0 hsl(40 40% 98% / 0.5),
+      0 10px 28px hsl(25 30% 12% / 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .gallery-piece:hover .gallery-piece__frame {
+    transform: translateY(-3px);
+    box-shadow:
+      inset 0 1px 0 hsl(40 40% 98% / 0.55),
+      0 18px 40px hsl(25 30% 12% / 0.14);
+  }
+
+  .gallery-piece__mat {
+    @apply relative aspect-square overflow-hidden bg-white;
+  }
+
+  .gallery-piece__image {
+    @apply h-full w-full object-contain;
+    transform: scale(1.2);
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .gallery-piece:hover .gallery-piece__image {
+    transform: scale(1.26);
+  }
+
+  .gallery-piece__cta {
+    @apply absolute inset-x-3 bottom-3 z-10 flex items-center justify-center gap-2 bg-primary py-3 text-sm font-medium text-primary-foreground;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.28s ease, transform 0.28s ease, background 0.2s ease;
+  }
+
+  .gallery-piece:hover .gallery-piece__cta {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .gallery-piece__cta:hover {
+    background: hsl(var(--accent));
+    color: hsl(var(--accent-foreground));
+  }
+
+  .gallery-piece__label {
+    @apply mt-3 flex items-end justify-between gap-3 px-0.5;
+  }
+
+  .gallery-piece__title {
+    @apply font-display text-lg font-semibold leading-snug text-foreground transition-colors line-clamp-1 md:text-xl;
+  }
+
+  .gallery-piece:hover .gallery-piece__title {
+    color: hsl(var(--primary));
+  }
+
+  .gallery-piece__meta {
+    @apply mt-0.5 text-[10px] uppercase tracking-[0.16em] text-muted-foreground;
+  }
+
+  .gallery-piece__price {
+    @apply font-display text-base font-semibold text-foreground md:text-lg;
+  }
+
+  .gallery-piece__currency {
+    @apply text-xs font-sans font-medium text-muted-foreground;
+  }
+
+  /* Product detail gallery */
+  .product-detail-stage {
+    @apply relative aspect-square overflow-hidden;
+    padding: 0.85rem;
+    background: linear-gradient(145deg, hsl(38 25% 86%), hsl(30 18% 80%));
+    box-shadow: 0 16px 40px hsl(25 30% 12% / 0.1);
+  }
+
+  .product-detail-stage img {
+    @apply h-full w-full bg-white object-contain;
+    transform: scale(1.18);
+  }
+
+  .product-detail-thumb {
+    @apply aspect-square overflow-hidden bg-white transition-all duration-300;
+    box-shadow: inset 0 0 0 1px hsl(25 30% 12% / 0.1);
+  }
+
+  .product-detail-thumb.is-active {
+    box-shadow: inset 0 0 0 2px hsl(var(--primary));
+  }
+
+  .product-detail-thumb img {
+    @apply h-full w-full scale-110 object-contain transition-transform duration-300;
+  }
+
+  .product-detail-thumb:hover img {
+    transform: scale(1.14);
+  }
+
+  .product-showcase__badge {
+    @apply bg-primary px-2.5 py-1 text-[11px] font-medium text-primary-foreground;
+  }
+
+  .product-showcase__badge--sale {
+    @apply bg-accent text-accent-foreground;
   }
 
   /* Underline animation for links */
@@ -375,45 +564,54 @@
   }
 }
 
-/* CASASHOP admin — dark charcoal + peach accent (scoped) */
-.casashop-admin {
-  --background: 0 0% 7%;
-  --foreground: 30 20% 96%;
-  --card: 0 0% 10%;
-  --card-foreground: 30 20% 96%;
-  --popover: 0 0% 11%;
-  --popover-foreground: 30 20% 96%;
-  --primary: 6 58% 75%;
-  --primary-foreground: 0 0% 8%;
-  --secondary: 0 0% 14%;
-  --secondary-foreground: 30 20% 96%;
-  --muted: 0 0% 14%;
-  --muted-foreground: 220 10% 62%;
-  --accent: 6 58% 75%;
-  --accent-foreground: 0 0% 8%;
-  --destructive: 0 65% 55%;
+/* Manzili admin — shadcn tokens follow warm Bonplan light theme inside admin shell */
+.admin-root,
+.admin-login {
+  --background: 36 33% 94%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 42 68% 52%;
+  --primary-foreground: 30 40% 8%;
+  --secondary: 36 30% 92%;
+  --secondary-foreground: 25 35% 22%;
+  --muted: 210 20% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 42 68% 52%;
+  --accent-foreground: 30 40% 8%;
+  --destructive: 0 72% 51%;
   --destructive-foreground: 0 0% 98%;
-  --border: 0 0% 18%;
-  --input: 0 0% 18%;
-  --ring: 6 58% 75%;
-  --shadow-card: 0 8px 28px hsl(0 0% 0% / 0.35);
-  background: hsl(var(--background));
-  color: hsl(var(--foreground));
+  --border: 210 20% 92%;
+  --input: 210 20% 92%;
+  --ring: 42 68% 52%;
 }
 
-.casashop-admin .text-on-primary {
-  color: hsl(var(--primary-foreground));
+.admin-section-title {
+  margin: 0;
+  font-family: var(--admin-display), Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--admin-text, #0f172a);
 }
 
-.casashop-admin-card {
-  @apply rounded-xl border border-border bg-card;
-  box-shadow: var(--shadow-card);
+.admin-section-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.8rem;
+  color: var(--admin-muted, #64748b);
 }
 
-.casashop-admin-title {
-  @apply font-display text-base font-semibold tracking-tight text-foreground;
+.admin-on-accent {
+  color: #1a1200 !important;
 }
 
-.casashop-admin-subtitle {
-  @apply text-xs text-muted-foreground;
+.admin-root .bg-primary {
+  background-color: var(--admin-orange, #d9a12e) !important;
+  color: #1a1200 !important;
+}
+
+.admin-root .hover\:bg-primary\/90:hover {
+  background-color: #c8921f !important;
 }

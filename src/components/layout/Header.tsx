@@ -54,12 +54,12 @@ const Header = () => {
       >
         {/* Top bar — only on solid header */}
         {!isTransparent && (
-          <div className="bg-primary text-primary-foreground py-2 text-sm">
+          <div className="bg-primary text-primary-foreground py-2.5 text-sm md:text-base">
             <div className="container-custom flex items-center justify-between">
               <div className="flex items-center gap-6">
-                <a href="tel:+21620806000" className="flex items-center gap-2 hover:text-accent transition-colors">
+                <a href="tel:+21652271887" className="flex items-center gap-2 hover:text-accent transition-colors">
                   <Phone className="w-4 h-4" />
-                  <span>+216 20 806 000</span>
+                  <span>+216 52 271 887</span>
                 </a>
                 <span className="hidden md:flex items-center gap-2">
                   <MapPin className="w-4 h-4" />
@@ -78,12 +78,12 @@ const Header = () => {
           <div className="flex items-center justify-between h-20">
             <Link to="/" className="flex-shrink-0">
               <motion.h1
-                className={`text-2xl md:text-3xl font-display font-bold transition-colors ${
+                className={`text-3xl md:text-4xl font-display font-bold transition-colors ${
                   isTransparent ? "text-white drop-shadow-sm" : "text-primary"
                 }`}
                 whileHover={{ scale: 1.02 }}
               >
-                CASASHOP
+                Manzili
               </motion.h1>
             </Link>
 
@@ -92,7 +92,7 @@ const Header = () => {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`link-underline text-sm font-medium transition-colors ${
+                  className={`link-underline text-base font-medium transition-colors ${
                     isTransparent
                       ? location.pathname === link.path
                         ? "text-white"

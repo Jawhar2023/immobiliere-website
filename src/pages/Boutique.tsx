@@ -1,6 +1,7 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
+import { useSearchParams } from "react-router-dom";
 import { motion } from "framer-motion";
-import { Filter, Grid3X3, List, SlidersHorizontal } from "lucide-react";
+import { SlidersHorizontal } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import Layout from "@/components/layout/Layout";
 import ProductCard from "@/components/products/ProductCard";
@@ -8,15 +9,33 @@ import { products, categories } from "@/data/products";
 
 const Boutique = () => {
   const { t } = useTranslation();
+  const [searchParams] = useSearchParams();
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [selectedCollection, setSelectedCollection] = useState<string | null>(null);
   const [sortBy, setSortBy] = useState<string>("featured");
-  const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
+
+  useEffect(() => {
+    const category = searchParams.get("category");
+    const collection = searchParams.get("collection");
+    if (category && categories.some((c) => c.id === category)) {
+      setSelectedCategory(category);
+    }
+    if (collection) {
+      setSelectedCollection(collection);
+    }
+  }, [searchParams]);
 
   const filteredProducts = useMemo(() => {
     let filtered = [...products];
-    
+
     if (selectedCategory !== "all") {
       filtered = filtered.filter((p) => p.category === selectedCategory);
+    }
+
+    if (selectedCollection) {
+      filtered = filtered.filter(
+        (p) => p.collection.toLowerCase() === selectedCollection.toLowerCase()
+      );
     }
 
     switch (sortBy) {
@@ -37,155 +56,108 @@ const Boutique = () => {
     }
 
     return filtered;
-  }, [selectedCategory, sortBy]);
+  }, [selectedCategory, selectedCollection, sortBy]);
 
   return (
     <Layout>
-      {/* Page Header */}
-      <section className="bg-secondary py-16 md:py-24">
-        <div className="container-custom">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-center"
-          >
-            <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-4">
-              {t("shop.title")}
-            </h1>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              {t("shop.subtitle")}
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Filters and Products */}
-      <section className="section-padding">
-        <div className="container-custom">
-          <div className="flex flex-col lg:flex-row gap-8">
-            {/* Sidebar Filters */}
-            <motion.aside
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              className="lg:w-64 flex-shrink-0"
+      <div className="boutique-page">
+        {/* Compact header band */}
+        <section className="boutique-page__hero">
+          <div className="boutique-page__hero-inner">
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="mb-2 text-[11px] font-semibold uppercase tracking-[0.3em] text-accent"
             >
-              <div className="sticky top-28">
-                <div className="flex items-center gap-2 mb-6">
-                  <Filter className="w-5 h-5" />
-                  <h2 className="text-lg font-semibold">{t("shop.filters")}</h2>
-                </div>
+              Manzili
+            </motion.p>
+            <motion.h1
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.05 }}
+              className="font-display text-4xl font-bold text-foreground md:text-5xl"
+            >
+              {t("shop.title")}
+            </motion.h1>
+            <motion.p
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.1 }}
+              className="mt-3 max-w-lg text-muted-foreground"
+            >
+              {t("shop.subtitle")}
+            </motion.p>
+          </div>
+        </section>
 
-                {/* Categories */}
-                <div className="mb-8">
-                  <h3 className="font-medium mb-4">{t("shop.categories")}</h3>
-                  <div className="space-y-2">
-                    <button
-                      onClick={() => setSelectedCategory("all")}
-                      className={`w-full text-left rtl:text-right px-4 py-2 rounded-lg transition-colors ${
-                        selectedCategory === "all"
-                          ? "bg-primary text-primary-foreground"
-                          : "hover:bg-secondary"
-                      }`}
-                    >
-                      {t("shop.allProducts")}
-                    </button>
-                    {categories.map((cat) => (
-                      <button
-                        key={cat.id}
-                        onClick={() => setSelectedCategory(cat.id)}
-                        className={`w-full text-left rtl:text-right px-4 py-2 rounded-lg transition-colors ${
-                          selectedCategory === cat.id
-                            ? "bg-primary text-primary-foreground"
-                            : "hover:bg-secondary"
-                        }`}
-                      >
-                        {t(`categories.${cat.id}`)}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </motion.aside>
-
-            {/* Products Grid */}
-            <div className="flex-1">
-              {/* Toolbar */}
-              <motion.div
-                initial={{ opacity: 0, y: -10 }}
-                animate={{ opacity: 1, y: 0 }}
-                className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8 pb-6 border-b border-border"
-              >
-                <p className="text-muted-foreground">
-                  {t("shop.productCount", { count: filteredProducts.length })}
-                </p>
-
-                <div className="flex items-center gap-4">
-                  {/* Sort */}
-                  <div className="flex items-center gap-2">
-                    <SlidersHorizontal className="w-4 h-4 text-muted-foreground" />
-                    <select
-                      value={sortBy}
-                      onChange={(e) => setSortBy(e.target.value)}
-                      className="bg-transparent border-none focus:outline-none text-sm cursor-pointer"
-                    >
-                      <option value="featured">{t("shop.sortFeatured")}</option>
-                      <option value="newest">{t("shop.sortNewest")}</option>
-                      <option value="price-low">{t("shop.sortPriceLow")}</option>
-                      <option value="price-high">{t("shop.sortPriceHigh")}</option>
-                      <option value="rating">{t("shop.sortRating")}</option>
-                    </select>
-                  </div>
-
-                  {/* View mode */}
-                  <div className="flex items-center gap-1 border-l border-border pl-4 rtl:border-l-0 rtl:border-r rtl:pl-0 rtl:pr-4">
-                    <button
-                      onClick={() => setViewMode("grid")}
-                      className={`p-2 rounded ${
-                        viewMode === "grid" ? "bg-secondary" : ""
-                      }`}
-                    >
-                      <Grid3X3 className="w-4 h-4" />
-                    </button>
-                    <button
-                      onClick={() => setViewMode("list")}
-                      className={`p-2 rounded ${
-                        viewMode === "list" ? "bg-secondary" : ""
-                      }`}
-                    >
-                      <List className="w-4 h-4" />
-                    </button>
-                  </div>
-                </div>
-              </motion.div>
-
-              {/* Products */}
-              <div
-                className={`grid gap-6 ${
-                  viewMode === "grid"
-                    ? "grid-cols-1 sm:grid-cols-2 xl:grid-cols-3"
-                    : "grid-cols-1"
+        {/* Full-bleed gallery wall */}
+        <section className="boutique-page__gallery">
+          <div className="boutique-page__toolbar">
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setSelectedCategory("all");
+                  setSelectedCollection(null);
+                }}
+                className={`boutique-chip ${
+                  selectedCategory === "all" && !selectedCollection ? "is-active" : ""
                 }`}
               >
-                {filteredProducts.map((product, index) => (
-                  <ProductCard key={product.id} product={product} index={index} />
-                ))}
-              </div>
-
-              {filteredProducts.length === 0 && (
-                <motion.div
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  className="text-center py-16"
+                {t("shop.allProducts")}
+              </button>
+              {categories.map((cat) => (
+                <button
+                  key={cat.id}
+                  type="button"
+                  onClick={() => {
+                    setSelectedCategory(cat.id);
+                    setSelectedCollection(null);
+                  }}
+                  className={`boutique-chip ${
+                    selectedCategory === cat.id && !selectedCollection ? "is-active" : ""
+                  }`}
                 >
-                  <p className="text-lg text-muted-foreground">
-                    {t("shop.empty")}
-                  </p>
-                </motion.div>
-              )}
+                  {t(`categories.${cat.id}`)}
+                </button>
+              ))}
+            </div>
+
+            <div className="flex items-center gap-3 text-sm text-muted-foreground">
+              <span className="font-medium text-foreground">
+                {t("shop.productCount", { count: filteredProducts.length })}
+              </span>
+              <span className="hidden h-4 w-px bg-border sm:block" />
+              <div className="flex items-center gap-2">
+                <SlidersHorizontal className="h-4 w-4" />
+                <select
+                  value={sortBy}
+                  onChange={(e) => setSortBy(e.target.value)}
+                  className="cursor-pointer border-none bg-transparent focus:outline-none"
+                >
+                  <option value="featured">{t("shop.sortFeatured")}</option>
+                  <option value="newest">{t("shop.sortNewest")}</option>
+                  <option value="price-low">{t("shop.sortPriceLow")}</option>
+                  <option value="price-high">{t("shop.sortPriceHigh")}</option>
+                  <option value="rating">{t("shop.sortRating")}</option>
+                </select>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+
+          <div className="boutique-page__grid">
+            {filteredProducts.map((product, index) => (
+              <ProductCard key={product.id} product={product} index={index} />
+            ))}
+          </div>
+
+          {filteredProducts.length === 0 && (
+            <div className="py-20 text-center">
+              <p className="text-lg text-muted-foreground">{t("shop.empty")}</p>
+            </div>
+          )}
+        </section>
+      </div>
     </Layout>
   );
 };

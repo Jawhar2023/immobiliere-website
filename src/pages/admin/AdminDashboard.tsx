@@ -105,6 +105,7 @@ import { downloadBookingsExportCsv } from "@/lib/bookingCsvExport";
 import { InvoiceFactureSection } from "@/components/admin/InvoiceFactureSection";
 import { StockOverviewWidget } from "@/components/admin/StockOverviewWidget";
 import { translateShopCategoryLabelsFromSlug } from "@/lib/aiCategoryLabels";
+import "@/styles/admin.css";
 
 type TabId =
   | "overview"
@@ -147,28 +148,29 @@ const sidebarItems: { id: TabId; icon: typeof LayoutDashboard }[] = [
 ];
 
 const chartTooltipStyle = {
-  background: "hsl(var(--card))",
-  border: "1px solid hsl(var(--border))",
-  borderRadius: "8px",
-  color: "hsl(var(--foreground))",
+  background: "#ffffff",
+  border: "1px solid #e6ebf0",
+  borderRadius: "12px",
+  color: "#0f172a",
   fontSize: "12px",
+  boxShadow: "0 8px 24px rgba(15,23,42,0.08)",
 } as const;
 
-const ACCENT_BRAND = "#E4A098";
+const ACCENT_BRAND = "#d9a12e";
+const NAVY_BRAND = "#38251a";
 
 const statusColors: Record<BookingStatus, string> = {
-  pending: "bg-amber-500/20 text-amber-400",
-  confirmed: "bg-cyan-500/20 text-cyan-300",
-  completed: "bg-emerald-500/20 text-emerald-400",
-  cancelled: "bg-destructive/20 text-destructive",
+  pending: "admin-pill pending",
+  confirmed: "admin-pill confirmed",
+  completed: "admin-pill completed",
+  cancelled: "admin-pill cancelled",
 };
 
 const CATEGORY_LABELS: Record<string, string> = {
-  salon: "Salon",
-  "salle-a-manger": "Salle à manger",
-  chambre: "Chambre",
-  eclairage: "Éclairage",
-  decoration: "Décoration",
+  chaises: "Chaises",
+  tables: "Tables",
+  horloges: "Horloges murales",
+  lustres: "Lustres",
   other: "Autre",
 };
 
@@ -211,142 +213,130 @@ export default function AdminDashboard() {
   const recent = bookings.slice(0, 8);
 
   return (
-    <div dir={lang === "ar" ? "rtl" : "ltr"} className="casashop-admin min-h-screen font-sans antialiased">
-      <motion.aside
-        animate={{ width: collapsed ? 72 : 240 }}
-        className="fixed bottom-0 left-0 top-0 z-40 flex flex-col border-r border-border bg-card"
-      >
-        <div className="flex h-16 items-center gap-2 border-b border-border px-4">
-          <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-primary/10">
-            <ShoppingBag className="h-5 w-5 text-primary" strokeWidth={2.25} />
-          </div>
-          {!collapsed && (
-            <span className="font-display text-lg font-bold tracking-wide text-foreground">
-              CASA<span className="text-primary">SHOP</span>
-            </span>
-          )}
-        </div>
-        <nav className="flex-1 space-y-1 px-2 py-4">
-          {sidebarItems.map((item) => (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => setActiveTab(item.id)}
-              className={cn(
-                "flex w-full items-center gap-3 rounded-lg py-2.5 pl-3 pr-3 text-sm transition-colors",
-                activeTab === item.id
-                  ? "border-l-2 border-primary bg-primary/10 font-semibold text-primary"
-                  : "border-l-2 border-transparent text-muted-foreground hover:bg-muted hover:text-foreground",
-              )}
-            >
-              <item.icon className="h-5 w-5 flex-shrink-0" />
-              {!collapsed && <span>{TAB_LABELS[item.id][lang]}</span>}
-            </button>
-          ))}
-        </nav>
-        <div className="space-y-1 border-t border-border p-2">
-          <button
-            type="button"
-            onClick={() => {
-              logoutAdmin();
-              navigate("/admin/login", { replace: true });
-              toast.success("Déconnexion");
-            }}
-            className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-red-400"
-          >
-            <LogOut className="h-5 w-5 shrink-0" />
+    <div className="admin-root" dir={lang === "ar" ? "rtl" : "ltr"}>
+      <div className={`admin-shell ${collapsed ? "is-collapsed" : ""}`}>
+        <motion.aside
+          className={`admin-sidebar ${collapsed ? "collapsed" : ""}`}
+          animate={{ width: collapsed ? 78 : 248 }}
+          transition={{ type: "spring", stiffness: 260, damping: 28 }}
+        >
+          <div className="admin-sidebar-brand">
+            <div className="mark">MZ</div>
             {!collapsed && (
-              <span>
-                {lang === "fr" ? "Déconnexion" : lang === "ar" ? "خروج" : "Log out"}
-              </span>
+              <div className="text">
+                <strong>
+                  Man<span>zili</span>
+                </strong>
+                <em>{lang === "ar" ? "لوحة التحكم" : "Admin"}</em>
+              </div>
             )}
-          </button>
-          <button
-            type="button"
-            onClick={() => setCollapsed(!collapsed)}
-            className="flex w-full items-center justify-center rounded-lg p-2 text-muted-foreground hover:bg-muted hover:text-foreground"
-          >
-            {collapsed ? <ChevronRight className="h-4 w-4" /> : <ChevronLeft className="h-4 w-4" />}
-          </button>
-        </div>
-      </motion.aside>
-
-      <main
-        className="min-h-screen transition-all duration-300"
-        style={{ marginLeft: collapsed ? 72 : 240 }}
-      >
-        <header className="flex h-16 items-center justify-between border-b border-border bg-background/90 px-6 backdrop-blur-md">
-          <h1 className="font-display text-xl font-semibold tracking-tight text-foreground">
-            {TAB_LABELS[activeTab][lang]}
-          </h1>
-          <div className="flex items-center gap-4">
-            <div className="flex rounded-full border border-border bg-muted p-0.5 text-xs font-medium">
-              {(["fr", "en", "ar"] as const).map((l) => (
-                <button
-                  key={l}
-                  type="button"
-                  onClick={() => setLang(l)}
-                  className={cn(
-                    "rounded-full px-3 py-1.5 uppercase tracking-wide transition-all",
-                    lang === l
-                      ? "bg-primary font-semibold text-on-primary shadow-sm"
-                      : "text-muted-foreground hover:text-foreground",
-                  )}
-                >
-                  {l}
-                </button>
-              ))}
-            </div>
-            <Link
-              to="/"
-              className="text-sm text-muted-foreground transition-colors hover:text-primary"
-            >
-              {BACK_LINK[lang]}
-            </Link>
           </div>
-        </header>
 
-        <div className="p-6">
-          {activeTab === "overview" && (
-            <OverviewSection
-              totalBookings={totalBookings}
-              revenue={revenue}
-              pending={pending}
-              fleetCount={products.length}
-              monthlyChart={monthlyChart}
-              pieMix={pieMix}
-              recent={recent}
-            />
-          )}
-          {activeTab === "categories" && <CategoriesSection onChanged={refresh} lang={lang} />}
-          {activeTab === "optic" && <ProductsSection products={products} onChanged={refresh} />}
-          {activeTab === "stock" && (
-            <div className="mx-auto max-w-6xl">
-              <StockOverviewWidget
-                products={stockOverviewProducts}
-                onAdjustStock={(id, next) => {
-                  updateAdminProduct(id, { stock: Math.max(0, Math.floor(next)) });
-                  refresh();
-                }}
-                onRestock={() => setActiveTab("optic")}
-              />
+          <nav>
+            {sidebarItems.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                className={`admin-nav-btn ${activeTab === item.id ? "active" : ""}`}
+                onClick={() => setActiveTab(item.id)}
+                title={TAB_LABELS[item.id][lang]}
+              >
+                <item.icon />
+                {!collapsed && <span>{TAB_LABELS[item.id][lang]}</span>}
+              </button>
+            ))}
+          </nav>
+
+          <div className="admin-sidebar-foot">
+            <button
+              type="button"
+              className="admin-nav-btn danger"
+              onClick={() => {
+                logoutAdmin();
+                navigate("/admin/login", { replace: true });
+                toast.success("Déconnexion");
+              }}
+            >
+              <LogOut />
+              {!collapsed && (
+                <span>{lang === "fr" ? "Déconnexion" : lang === "ar" ? "خروج" : "Log out"}</span>
+              )}
+            </button>
+            <button
+              type="button"
+              className="admin-nav-btn"
+              onClick={() => setCollapsed((c) => !c)}
+              title="Collapse"
+            >
+              {collapsed ? <ChevronRight /> : <ChevronLeft />}
+            </button>
+          </div>
+        </motion.aside>
+
+        <main className="admin-main">
+          <header className="admin-top no-print">
+            <h1>{TAB_LABELS[activeTab][lang]}</h1>
+            <div className="admin-top-actions">
+              <div className="admin-lang">
+                {(["fr", "en", "ar"] as const).map((l) => (
+                  <button
+                    key={l}
+                    type="button"
+                    className={lang === l ? "active" : ""}
+                    onClick={() => setLang(l)}
+                  >
+                    {l}
+                  </button>
+                ))}
+              </div>
+              <Link to="/" className="admin-top-link">
+                {BACK_LINK[lang]}
+              </Link>
             </div>
-          )}
-          {activeTab === "bookings" && (
-            <BookingsSection bookings={bookings} onChanged={refresh} lang={lang} />
-          )}
-          {activeTab === "customers" && (
-            <CustomersSection
-              derived={derivedCustomers}
-              manual={manualCustomers}
-              bookings={bookings}
-              onChanged={refresh}
-            />
-          )}
-          {activeTab === "analytics" && <AnalyticsSection bookings={bookings} />}
-          {activeTab === "facture" && <InvoiceFactureSection bookings={bookings} lang={lang} />}
-        </div>
-      </main>
+          </header>
+
+          <div className="admin-content">
+            {activeTab === "overview" && (
+              <OverviewSection
+                totalBookings={totalBookings}
+                revenue={revenue}
+                pending={pending}
+                fleetCount={products.length}
+                monthlyChart={monthlyChart}
+                pieMix={pieMix}
+                recent={recent}
+              />
+            )}
+            {activeTab === "categories" && <CategoriesSection onChanged={refresh} lang={lang} />}
+            {activeTab === "optic" && <ProductsSection products={products} onChanged={refresh} />}
+            {activeTab === "stock" && (
+              <div className="mx-auto max-w-6xl">
+                <StockOverviewWidget
+                  products={stockOverviewProducts}
+                  onAdjustStock={(id, next) => {
+                    updateAdminProduct(id, { stock: Math.max(0, Math.floor(next)) });
+                    refresh();
+                  }}
+                  onRestock={() => setActiveTab("optic")}
+                />
+              </div>
+            )}
+            {activeTab === "bookings" && (
+              <BookingsSection bookings={bookings} onChanged={refresh} lang={lang} />
+            )}
+            {activeTab === "customers" && (
+              <CustomersSection
+                derived={derivedCustomers}
+                manual={manualCustomers}
+                bookings={bookings}
+                onChanged={refresh}
+              />
+            )}
+            {activeTab === "analytics" && <AnalyticsSection bookings={bookings} />}
+            {activeTab === "facture" && <InvoiceFactureSection bookings={bookings} lang={lang} />}
+          </div>
+        </main>
+      </div>
     </div>
   );
 }
@@ -369,8 +359,8 @@ function OverviewSection({
   recent: CheckoutBooking[];
 }) {
   return (
-    <div className="space-y-6">
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <div className="admin-stack">
+      <div className="admin-stats">
         <StatCard tone="blue" icon={CalendarCheck} label="Total commandes" value={String(totalBookings)} />
         <StatCard
           tone="emerald"
@@ -387,10 +377,10 @@ function OverviewSection({
         />
       </div>
 
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-        <div className="casashop-admin-card p-5">
-          <h3 className="casashop-admin-title">Revenus (12 derniers mois)</h3>
-          <p className="casashop-admin-subtitle mb-4">
+      <div className="admin-grid-2">
+        <div className="admin-card" style={{ padding: 20 }}>
+          <h3 className="admin-section-title">Revenus (12 derniers mois)</h3>
+          <p className="admin-section-subtitle" style={{ marginBottom: 16 }}>
             Basé sur les commandes enregistrées depuis le panier.
           </p>
           <ResponsiveContainer width="100%" height={280}>
@@ -401,7 +391,7 @@ function OverviewSection({
                   <stop offset="95%" stopColor={ACCENT_BRAND} stopOpacity={0} />
                 </linearGradient>
               </defs>
-              <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e6ebf0" />
               <XAxis dataKey="month" stroke="#64748b" fontSize={11} angle={-35} textAnchor="end" height={56} />
               <YAxis stroke="#64748b" fontSize={12} tickFormatter={(v) => `${v} DT`} />
               <Tooltip
@@ -422,9 +412,9 @@ function OverviewSection({
           </ResponsiveContainer>
         </div>
 
-        <div className="casashop-admin-card p-5">
-          <h3 className="casashop-admin-title">Commandes par produit</h3>
-          <p className="casashop-admin-subtitle mb-4">
+        <div className="admin-card" style={{ padding: 20 }}>
+          <h3 className="admin-section-title">Commandes par produit</h3>
+          <p className="admin-section-subtitle" style={{ marginBottom: 16 }}>
             Répartition des articles (quantités) sur les commandes.
           </p>
           {pieMix.length === 0 ? (
@@ -462,10 +452,10 @@ function OverviewSection({
         </div>
       </div>
 
-      <div className="overflow-hidden casashop-admin-card">
+      <div className="overflow-hidden admin-card">
         <div className="border-b border-border p-5">
-          <h3 className="casashop-admin-title">Commandes récentes</h3>
-          <p className="casashop-admin-subtitle mt-1">Depuis le formulaire panier du site</p>
+          <h3 className="admin-section-title">Commandes récentes</h3>
+          <p className="admin-section-subtitle mt-1">Depuis le formulaire panier du site</p>
         </div>
         <div className="overflow-x-auto">
           {recent.length === 0 ? (
@@ -506,12 +496,7 @@ function OverviewSection({
                       {b.items.map((i) => `${i.quantity}× ${i.name}`).join(", ")}
                     </td>
                     <td className="p-3">
-                      <span
-                        className={cn(
-                          "rounded-full px-2 py-0.5 text-[10px] font-medium capitalize",
-                          statusColors[b.status],
-                        )}
-                      >
+                      <span className={cn(statusColors[b.status], "capitalize")}>
                         {b.status}
                       </span>
                     </td>
@@ -529,13 +514,6 @@ function OverviewSection({
   );
 }
 
-const statToneIcon: Record<"blue" | "emerald" | "violet" | "amber", string> = {
-  blue: "bg-sky-500/15 text-sky-300 ring-1 ring-sky-500/20",
-  emerald: "bg-emerald-500/15 text-emerald-400 ring-1 ring-emerald-500/20",
-  violet: "bg-violet-500/15 text-violet-300 ring-1 ring-violet-500/20",
-  amber: "bg-amber-500/15 text-amber-400 ring-1 ring-amber-500/20",
-};
-
 function StatCard({
   icon: Icon,
   label,
@@ -545,24 +523,22 @@ function StatCard({
   icon: React.ComponentType<{ className?: string }>;
   label: string;
   value: string;
-  tone: keyof typeof statToneIcon;
+  tone: "blue" | "emerald" | "violet" | "amber";
 }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
-      className="casashop-admin-card p-5 shadow-[var(--shadow-card)]"
+      className="admin-stat"
     >
-      <div className="mb-3 flex items-center justify-between">
-        <div className={cn("flex h-10 w-10 items-center justify-center rounded-lg", statToneIcon[tone])}>
+      <div className="admin-stat-top">
+        <div className={`admin-stat-icon ${tone}`}>
           <Icon className="h-5 w-5" />
         </div>
-        <span className="text-[10px] font-semibold uppercase tracking-wider text-emerald-400">
-          live
-        </span>
+        <span className="admin-live">live</span>
       </div>
-      <p className="font-display text-3xl font-bold tracking-tight text-foreground">{value}</p>
-      <p className="mt-1.5 text-xs leading-snug text-muted-foreground">{label}</p>
+      <strong>{value}</strong>
+      <span>{label}</span>
     </motion.div>
   );
 }
@@ -649,10 +625,10 @@ function CategoriesSection({ onChanged, lang }: { onChanged: () => void; lang: L
 
   return (
     <div className="space-y-6">
-      <div className="casashop-admin-card p-5">
-        <h3 className="casashop-admin-title">Rayons par défaut</h3>
-        <p className="casashop-admin-subtitle mb-3">
-          Catégories boutique : salon, salle-a-manger, chambre, eclairage, decoration.
+      <div className="admin-card p-5">
+        <h3 className="admin-section-title">Rayons par défaut</h3>
+        <p className="admin-section-subtitle mb-3">
+          Catégories boutique : chaises, tables, horloges, lustres.
         </p>
         <div className="flex flex-wrap gap-2">
           {BUILTIN_SHOP_CATEGORY_SLUGS.map((s) => (
@@ -666,9 +642,9 @@ function CategoriesSection({ onChanged, lang }: { onChanged: () => void; lang: L
         </div>
       </div>
 
-      <div className="casashop-admin-card p-5">
-        <h3 className="casashop-admin-title">Ajouter un rayon</h3>
-        <p className="casashop-admin-subtitle mb-4">
+      <div className="admin-card p-5">
+        <h3 className="admin-section-title">Ajouter un rayon</h3>
+        <p className="admin-section-subtitle mb-4">
           Ex. <code className="text-primary">promo</code> — libellés FR / EN / AR. Le bouton{" "}
           <Sparkles className="inline h-3.5 w-3.5 text-primary" /> remplit EN et AR à partir du slug
           ou du libellé FR.
@@ -732,7 +708,7 @@ function CategoriesSection({ onChanged, lang }: { onChanged: () => void; lang: L
             />
           </div>
           <div className="sm:col-span-2 lg:col-span-4">
-            <Button type="submit" className="bg-primary font-semibold text-on-primary hover:bg-primary/90">
+            <Button type="submit" className="bg-primary font-semibold admin-on-accent hover:bg-primary/90">
               <Plus className="mr-2 h-4 w-4" />
               {lang === "en" ? "Add category" : lang === "ar" ? "إضافة قسم" : "Ajouter le rayon"}
             </Button>
@@ -740,9 +716,9 @@ function CategoriesSection({ onChanged, lang }: { onChanged: () => void; lang: L
         </form>
       </div>
 
-      <div className="casashop-admin-card overflow-hidden">
+      <div className="admin-card overflow-hidden">
         <div className="border-b border-border bg-muted px-4 py-3">
-          <h3 className="casashop-admin-title">Rayons personnalisés</h3>
+          <h3 className="admin-section-title">Rayons personnalisés</h3>
         </div>
         <table className="w-full text-sm">
           <thead>
@@ -806,8 +782,8 @@ function ProductsSection({
     name: "",
     brand: "",
     sku: "",
-    category: "salon",
-    shopCategorySlug: "salon",
+    category: "chaises",
+    shopCategorySlug: "chaises",
     hidePrice: false,
     price: "",
     stock: "",
@@ -834,8 +810,8 @@ function ProductsSection({
       name: "",
       brand: "",
       sku: "",
-      category: "salon",
-      shopCategorySlug: "salon",
+      category: "chaises",
+      shopCategorySlug: "chaises",
       hidePrice: false,
       price: "",
       stock: "",
@@ -933,14 +909,28 @@ function ProductsSection({
             className="border-border bg-muted pl-10 text-foreground placeholder:text-muted-foreground"
           />
         </div>
-        <Button
-          type="button"
-          className="gap-2 bg-primary font-semibold text-on-primary shadow-sm hover:bg-primary/90"
-          onClick={openNew}
-        >
-          <Plus className="h-4 w-4" />
-          Nouveau produit
-        </Button>
+        <div className="flex flex-wrap gap-2">
+          <Button
+            type="button"
+            variant="outline"
+            className="gap-2 border-border"
+            onClick={() => {
+              syncCatalogToAdminProducts(SHOP_CATALOG);
+              onChanged();
+              toast.success("Catalogue boutique synchronisé");
+            }}
+          >
+            Synchroniser la boutique
+          </Button>
+          <Button
+            type="button"
+            className="gap-2 bg-primary font-semibold admin-on-accent shadow-sm hover:bg-primary/90"
+            onClick={openNew}
+          >
+            <Plus className="h-4 w-4" />
+            Nouveau produit
+          </Button>
+        </div>
       </div>
 
       <Dialog
@@ -1091,7 +1081,7 @@ function ProductsSection({
               <Button type="button" variant="outline" onClick={() => setOpen(false)}>
                 Annuler
               </Button>
-              <Button type="submit" className="bg-primary font-semibold text-on-primary hover:bg-primary/90">
+              <Button type="submit" className="bg-primary font-semibold admin-on-accent hover:bg-primary/90">
                 {editing ? "Enregistrer" : "Ajouter"}
               </Button>
             </DialogFooter>
@@ -1099,7 +1089,7 @@ function ProductsSection({
         </DialogContent>
       </Dialog>
 
-      <div className="overflow-hidden casashop-admin-card">
+      <div className="overflow-hidden admin-card">
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
             <thead>
@@ -1199,11 +1189,11 @@ function BookingsSection({
   }, [bookings, filter]);
 
   return (
-    <div className="casashop-admin-card">
+    <div className="admin-card">
       <div className="flex flex-col gap-3 border-b border-border p-5 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h3 className="casashop-admin-title">Toutes les commandes</h3>
-          <p className="casashop-admin-subtitle">Enregistrées depuis le panier du site.</p>
+          <h3 className="admin-section-title">Toutes les commandes</h3>
+          <p className="admin-section-subtitle">Enregistrées depuis le panier du site.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <Button
@@ -1227,7 +1217,7 @@ function BookingsSection({
               className={cn(
                 "rounded-lg px-3 py-1.5 text-xs font-medium capitalize",
                 filter === s
-                  ? "bg-primary font-medium text-on-primary"
+                  ? "bg-primary font-medium admin-on-accent"
                   : "bg-muted text-muted-foreground hover:text-foreground",
               )}
             >
@@ -1411,11 +1401,11 @@ function CustomersSection({
 
   return (
     <div className="space-y-6">
-      <div className="casashop-admin-card">
+      <div className="admin-card">
         <div className="flex flex-col gap-3 border-b border-border p-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h3 className="casashop-admin-title">Clients</h3>
-            <p className="casashop-admin-subtitle">
+            <h3 className="admin-section-title">Clients</h3>
+            <p className="admin-section-subtitle">
               Clients issus des commandes en ligne + saisie manuelle.
             </p>
           </div>
@@ -1431,7 +1421,7 @@ function CustomersSection({
             </div>
             <Button
               type="button"
-              className="gap-2 bg-primary font-semibold text-on-primary hover:bg-primary/90"
+              className="gap-2 bg-primary font-semibold admin-on-accent hover:bg-primary/90"
               onClick={() => setOpen(true)}
             >
               <Plus className="h-4 w-4" />
@@ -1469,7 +1459,7 @@ function CustomersSection({
                 <Button type="button" variant="outline" onClick={() => setOpen(false)}>
                   Annuler
                 </Button>
-                <Button type="submit" className="bg-primary text-on-primary hover:bg-primary/90">
+                <Button type="submit" className="bg-primary admin-on-accent hover:bg-primary/90">
                   Enregistrer
                 </Button>
               </DialogFooter>
@@ -1624,7 +1614,7 @@ function ClientProfileDialog({
             <div className="relative overflow-hidden border-b border-border bg-gradient-to-br from-muted via-card to-background px-6 py-7">
               <div className="relative flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
                 <div className="flex items-start gap-4">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-primary/80 text-2xl font-bold text-on-primary">
+                  <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-primary/80 text-2xl font-bold admin-on-accent">
                     {initials}
                   </div>
                   <div className="space-y-1.5">
@@ -1685,7 +1675,7 @@ function ClientProfileDialog({
                           type="button"
                           size="sm"
                           onClick={handleSave}
-                          className="gap-1.5 bg-primary text-on-primary hover:bg-primary/90"
+                          className="gap-1.5 bg-primary admin-on-accent hover:bg-primary/90"
                         >
                           <Save className="h-3.5 w-3.5" />
                           Enregistrer
@@ -1778,7 +1768,7 @@ function ClientProfileDialog({
                           </td>
                           <td className="px-2 py-2">{formatReceivedAt(b.createdAt)}</td>
                           <td className="px-2 py-2">
-                            <span className={cn("rounded-full px-2 py-0.5 capitalize", statusColors[b.status])}>
+                            <span className={cn(statusColors[b.status], "capitalize")}>
                               {b.status}
                             </span>
                           </td>
@@ -1844,26 +1834,30 @@ function AnalyticsSection({ bookings }: { bookings: CheckoutBooking[] }) {
       <p className="text-sm text-muted-foreground">
         Données issues des commandes enregistrées (12 derniers mois). Revenus hors statut annulé.
       </p>
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-        <div className="casashop-admin-card p-5">
-          <h3 className="casashop-admin-title">Tendances des commandes</h3>
-          <p className="casashop-admin-subtitle mb-4">Nombre de commandes par mois.</p>
+      <div className="admin-grid-2">
+        <div className="admin-card" style={{ padding: 20 }}>
+          <h3 className="admin-section-title">Tendances des commandes</h3>
+          <p className="admin-section-subtitle" style={{ marginBottom: 16 }}>
+            Nombre de commandes par mois.
+          </p>
           <ResponsiveContainer width="100%" height={300}>
             <BarChart data={monthly}>
-              <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e6ebf0" />
               <XAxis dataKey="month" stroke="#64748b" fontSize={11} angle={-35} textAnchor="end" height={56} />
               <YAxis stroke="#64748b" allowDecimals={false} />
               <Tooltip contentStyle={chartTooltipStyle} />
-              <Bar dataKey="bookings" name="bookings" fill="#a855f7" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="bookings" name="bookings" fill={ACCENT_BRAND} radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
-        <div className="casashop-admin-card p-5">
-          <h3 className="casashop-admin-title">Évolution du chiffre d&apos;affaires</h3>
-          <p className="casashop-admin-subtitle mb-4">Revenus cumulés par mois (hors annulés).</p>
+        <div className="admin-card" style={{ padding: 20 }}>
+          <h3 className="admin-section-title">Évolution du chiffre d&apos;affaires</h3>
+          <p className="admin-section-subtitle" style={{ marginBottom: 16 }}>
+            Revenus cumulés par mois (hors annulés).
+          </p>
           <ResponsiveContainer width="100%" height={300}>
             <LineChart data={monthly}>
-              <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e6ebf0" />
               <XAxis dataKey="month" stroke="#64748b" fontSize={11} angle={-35} textAnchor="end" height={56} />
               <YAxis stroke="#64748b" tickFormatter={(v) => `${v} DT`} />
               <Tooltip
@@ -1874,7 +1868,7 @@ function AnalyticsSection({ bookings }: { bookings: CheckoutBooking[] }) {
                 type="monotone"
                 dataKey="revenue"
                 name="revenue"
-                stroke={ACCENT_BRAND}
+                stroke={NAVY_BRAND}
                 strokeWidth={2.5}
                 dot={{ fill: ACCENT_BRAND, r: 4 }}
               />

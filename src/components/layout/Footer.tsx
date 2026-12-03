@@ -15,7 +15,7 @@ const Footer = () => {
     { key: "contact", path: "/contact" },
   ] as const;
 
-  const categoryIds = ["salon", "salle-a-manger", "chambre", "eclairage", "decoration"] as const;
+  const categoryIds = ["chaises", "tables", "horloges", "lustres"] as const;
 
   return (
     <footer className="bg-primary text-primary-foreground">
@@ -24,8 +24,8 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="space-y-6">
-            <h2 className="text-3xl font-display font-bold">CASASHOP</h2>
-            <p className="text-primary-foreground/80 leading-relaxed">
+            <h2 className="font-display text-4xl font-bold">Manzili</h2>
+            <p className="text-base leading-relaxed text-primary-foreground/80 md:text-lg">
               {t("footer.tagline")}
             </p>
             <div className="flex gap-4">
@@ -52,13 +52,13 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div className="space-y-6">
-            <h3 className="text-xl font-display font-semibold">{t("footer.quickLinks")}</h3>
+            <h3 className="font-display text-2xl font-semibold">{t("footer.quickLinks")}</h3>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.path}>
                   <Link
                     to={link.path}
-                    className="text-primary-foreground/80 hover:text-primary-foreground transition-colors link-underline"
+                    className="text-base text-primary-foreground/80 transition-colors link-underline hover:text-primary-foreground md:text-lg"
                   >
                     {t(`nav.${link.key}`)}
                   </Link>
@@ -69,13 +69,13 @@ const Footer = () => {
 
           {/* Categories */}
           <div className="space-y-6">
-            <h3 className="text-xl font-display font-semibold">{t("footer.categories")}</h3>
+            <h3 className="font-display text-2xl font-semibold">{t("footer.categories")}</h3>
             <ul className="space-y-3">
               {categoryIds.map((id) => (
                 <li key={id}>
                   <Link
                     to={`/boutique?category=${id}`}
-                    className="text-primary-foreground/80 hover:text-primary-foreground transition-colors link-underline"
+                    className="text-base text-primary-foreground/80 transition-colors link-underline hover:text-primary-foreground md:text-lg"
                   >
                     {t(`categories.${id}`)}
                   </Link>
@@ -86,7 +86,7 @@ const Footer = () => {
 
           {/* Contact */}
           <div className="space-y-6">
-            <h3 className="text-xl font-display font-semibold">{t("footer.contact")}</h3>
+            <h3 className="font-display text-2xl font-semibold">{t("footer.contact")}</h3>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 mt-0.5 flex-shrink-0" />
@@ -94,14 +94,14 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 flex-shrink-0" />
-                <a href="tel:+21620806000" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                  +216 20 806 000
+                <a href="tel:+21652271887" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                  +216 52 271 887
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 flex-shrink-0" />
-                <a href="mailto:contact@casashop.tn" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                  contact@casashop.tn
+                <a href="mailto:contact@manzili.tn" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                  contact@manzili.tn
                 </a>
               </li>
               <li className="flex items-center gap-3">

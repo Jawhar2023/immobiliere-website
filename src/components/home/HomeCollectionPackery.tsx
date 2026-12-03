@@ -2,16 +2,28 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import livingRoom from "@/assets/categories/living-room.jpg";
-import diningRoom from "@/assets/categories/dining-room.jpg";
-import bedroom from "@/assets/categories/bedroom.jpg";
-import decor from "@/assets/categories/decor.jpg";
 
 const tiles = [
-  { id: "salon", image: livingRoom, className: "md:col-span-2 md:row-span-2 min-h-[320px] md:min-h-[520px]" },
-  { id: "salle-a-manger", image: diningRoom, className: "min-h-[240px]" },
-  { id: "chambre", image: bedroom, className: "min-h-[240px]" },
-  { id: "decoration", image: decor, className: "md:col-span-2 min-h-[240px]" },
+  {
+    id: "chaises",
+    image: "/products/chaises/type-1/01.webp",
+    className: "md:col-span-2 md:row-span-2 min-h-[320px] md:min-h-[520px]",
+  },
+  {
+    id: "tables",
+    image: "/products/tables/type-1/01.webp",
+    className: "min-h-[240px]",
+  },
+  {
+    id: "horloges",
+    image: "/products/horloges/1/01.webp",
+    className: "min-h-[240px]",
+  },
+  {
+    id: "lustres",
+    image: "/products/lustres/2/01.webp",
+    className: "md:col-span-2 min-h-[240px]",
+  },
 ] as const;
 
 const HomeCollectionPackery = () => {
@@ -27,16 +39,16 @@ const HomeCollectionPackery = () => {
           className="mb-10 flex flex-col justify-between gap-4 md:mb-14 md:flex-row md:items-end"
         >
           <div>
-            <p className="mb-2 text-sm font-medium uppercase tracking-[0.2em] text-accent">
+            <p className="mb-2 text-base font-medium uppercase tracking-[0.2em] text-accent md:text-lg">
               {t("home.exploreCategory")}
             </p>
-            <h2 className="font-display text-3xl font-bold text-foreground md:text-5xl">
+            <h2 className="font-display text-4xl font-bold text-foreground md:text-5xl lg:text-6xl">
               {t("home.ourCollections")}
             </h2>
           </div>
           <Link
             to="/collections"
-            className="inline-flex items-center gap-2 text-sm font-medium text-primary transition hover:text-accent"
+            className="inline-flex items-center gap-2 text-base font-semibold text-primary transition hover:text-accent md:text-lg"
           >
             {t("home.viewAll")}
             <ArrowUpRight className="h-4 w-4" />
@@ -55,12 +67,12 @@ const HomeCollectionPackery = () => {
             >
               <Link
                 to={`/boutique?category=${tile.id}`}
-                className="group relative block h-full overflow-hidden rounded-2xl"
+                className="group relative block h-full overflow-hidden rounded-2xl bg-secondary"
               >
                 <img
                   src={tile.image}
                   alt={t(`categories.${tile.id}`)}
-                  className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-contain bg-white p-6 transition duration-700 group-hover:scale-105 md:p-10"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-5 md:p-7">

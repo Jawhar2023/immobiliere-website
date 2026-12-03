@@ -40,10 +40,10 @@ export function InvoiceFactureSection({
 
   return (
     <div className="grid gap-6 lg:grid-cols-5">
-      <div className="casashop-admin-card overflow-hidden lg:col-span-2">
+      <div className="admin-card overflow-hidden lg:col-span-2">
         <div className="border-b border-border p-5">
-          <h3 className="casashop-admin-title">{labels.title}</h3>
-          <p className="casashop-admin-subtitle mt-1">{labels.subtitle}</p>
+          <h3 className="admin-section-title">{labels.title}</h3>
+          <p className="admin-section-subtitle mt-1">{labels.subtitle}</p>
         </div>
         <div className="max-h-[560px] overflow-y-auto">
           {invoiceable.length === 0 ? (
@@ -71,7 +71,7 @@ export function InvoiceFactureSection({
         </div>
       </div>
 
-      <div className="casashop-admin-card p-6 lg:col-span-3">
+      <div className="admin-card p-6 lg:col-span-3">
         {!selected ? (
           <p className="py-16 text-center text-sm text-muted-foreground">{labels.empty}</p>
         ) : (

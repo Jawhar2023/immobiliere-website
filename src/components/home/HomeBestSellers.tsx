@@ -20,25 +20,25 @@ const HomeBestSellers = () => {
           className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end"
         >
           <div>
-            <p className="mb-2 text-sm font-medium uppercase tracking-[0.2em] text-accent">
+            <p className="mb-2 text-base font-medium uppercase tracking-[0.2em] text-accent md:text-lg">
               {t("home.bestsellers.eyebrow")}
             </p>
-            <h2 className="font-display text-3xl font-bold text-foreground md:text-5xl">
+            <h2 className="font-display text-4xl font-bold text-foreground md:text-5xl lg:text-6xl">
               {t("home.bestsellers.title")}
             </h2>
           </div>
           <Link
             to="/boutique"
-            className="inline-flex items-center gap-2 font-medium text-primary transition hover:text-accent"
+            className="inline-flex items-center gap-2 text-base font-semibold text-primary transition hover:text-accent md:text-lg"
           >
             {t("home.viewAllProducts")}
             <ArrowRight className="h-4 w-4 rtl:rotate-180" />
           </Link>
         </motion.div>
 
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-4 md:gap-8">
           {bestsellers.map((product, index) => (
-            <ProductCard key={product.id} product={product} index={index} />
+            <ProductCard key={product.id} product={product} index={index} variant="classic" />
           ))}
         </div>
       </div>

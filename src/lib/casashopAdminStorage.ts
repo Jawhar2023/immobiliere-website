@@ -199,7 +199,7 @@ export function deleteCustomShopCategory(slug: string) {
 }
 
 export function effectiveShopCategorySlug(p: AdminProduct): string {
-  return p.shopCategorySlug || p.category || "salon";
+  return p.shopCategorySlug || p.category || "chaises";
 }
 
 /* ---------- Products ---------- */
@@ -208,52 +208,38 @@ export function getAdminProducts(): AdminProduct[] {
   return readJson<AdminProduct[]>(PRODUCTS_KEY, []);
 }
 
+/** Keep admin Produits in sync with the boutique catalog (images, names, prices, categories). */
 export function syncCatalogToAdminProducts(catalog: Product[]) {
   const current = getAdminProducts();
-  if (current.length > 0) {
-    const missing = catalog.filter((p) => !current.some((c) => c.id === p.id));
-    if (missing.length === 0) return;
-    const now = new Date().toISOString();
-    const extras: AdminProduct[] = missing.map((p) => ({
+  const byId = new Map(current.map((p) => [p.id, p]));
+  const catalogIds = new Set(catalog.map((p) => p.id));
+  const now = new Date().toISOString();
+
+  const fromCatalog: AdminProduct[] = catalog.map((p) => {
+    const existing = byId.get(p.id);
+    return {
       id: p.id,
       name: p.name,
       brand: p.brand,
-      sku: `CS-${p.id.padStart(4, "0")}`,
+      sku: existing?.sku || `MZ-${p.id}`,
       category: p.category,
       shopCategorySlug: p.category,
-      hidePrice: false,
+      hidePrice: existing?.hidePrice ?? false,
       price: p.price,
-      stock: p.inStock ? 10 : 0,
+      stock: existing?.stock ?? (p.inStock ? 10 : 0),
       image: p.image,
       collection: p.collection,
       description: p.description,
       seededFromCatalog: true,
-      createdAt: now,
+      createdAt: existing?.createdAt ?? now,
       updatedAt: now,
-    }));
-    writeJson(PRODUCTS_KEY, [...current, ...extras]);
-    return;
-  }
+    };
+  });
 
-  const now = new Date().toISOString();
-  const seeded: AdminProduct[] = catalog.map((p) => ({
-    id: p.id,
-    name: p.name,
-    brand: p.brand,
-    sku: `CS-${p.id.padStart(4, "0")}`,
-    category: p.category,
-    shopCategorySlug: p.category,
-    hidePrice: false,
-    price: p.price,
-    stock: p.inStock ? 10 : 0,
-    image: p.image,
-    collection: p.collection,
-    description: p.description,
-    seededFromCatalog: true,
-    createdAt: now,
-    updatedAt: now,
-  }));
-  writeJson(PRODUCTS_KEY, seeded);
+  // Keep only products created in admin that are not part of the boutique catalog
+  const customOnly = current.filter((p) => !catalogIds.has(p.id));
+
+  writeJson(PRODUCTS_KEY, [...fromCatalog, ...customOnly]);
 }
 
 export function addAdminProduct(

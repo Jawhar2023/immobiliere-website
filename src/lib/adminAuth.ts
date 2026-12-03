@@ -9,9 +9,9 @@ const SESSION_KEY = "casashop-admin-session";
 
 /** Hardcoded admin credentials (client-side demo only). */
 export const ADMIN_CREDENTIALS = {
-  email: "admin@casashop.tn",
-  password: "Casashop2026!",
-  name: "CASASHOP Admin",
+  email: "admin@manzili.tn",
+  password: "Manzili2026!",
+  name: "Manzili Admin",
   userId: "admin-hardcoded",
 } as const;
 

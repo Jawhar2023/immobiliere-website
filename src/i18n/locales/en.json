@@ -1,379 +1,1217 @@
 {
-  "common": {
-    "currency": "DT",
-    "brand": "CASASHOP"
-  },
-  "nav": {
-    "home": "Home",
-    "shop": "Shop",
-    "collections": "Collections",
-    "about": "About",
-    "contact": "Contact"
-  },
-  "header": {
-    "location": "Tunis, Tunisia",
-    "reviews": "4.2 (32 reviews)",
-    "searchPlaceholder": "Search products...",
-    "languageLabel": "Language"
-  },
-  "footer": {
-    "tagline": "Your destination for elegant furniture and décor that transforms your home into a refined living space.",
-    "quickLinks": "Quick Links",
-    "categories": "Categories",
-    "contact": "Contact",
-    "address": "Tunis 2046, Tunisia",
-    "hours": "Mon - Sat: 9am - 7pm",
-    "copyright": "© {{year}} CASASHOP Tunisia. All rights reserved.",
-    "privacy": "Privacy Policy",
-    "terms": "Terms & Conditions"
-  },
-  "categories": {
-    "salon": "Living Room",
-    "salle-a-manger": "Dining Room",
-    "chambre": "Bedroom",
-    "eclairage": "Lighting",
-    "decoration": "Décor"
-  },
-  "collections": {
-    "milano": "Contemporary Italian design",
-    "torino": "Classic elegance",
-    "eleganza": "Refined luxury",
-    "nordic": "Scandinavian simplicity",
-    "royal": "Golden opulence",
-    "artisan": "Handmade with love"
-  },
-  "product": {
-    "badgeNew": "New",
-    "badgeSale": "Sale",
-    "addToCart": "Add to cart",
-    "notFound": "Product not found",
-    "backToShop": "Back to shop",
-    "reviewsCount": "({{count}} reviews)",
-    "features": "Features:",
-    "shipping": "Shipping",
-    "shippingNote": "Free from 500 DT",
-    "warranty": "Warranty",
-    "warrantyNote": "5 years",
-    "returns": "Returns",
-    "returnsNote": "30 days",
-    "related": "Related Products",
-    "toastAdded": "Added to cart!",
-    "toastAddedDesc": "{{qty}}x {{name}} added to your cart."
-  },
-  "products": {
-    "1": {
-      "name": "Milano Modular Sofa",
-      "description": "An elegant modular sofa that combines comfort and contemporary design. Perfect for large living spaces.",
-      "features": ["Premium fabric", "Solid wood frame", "Removable cushion covers", "5-year warranty"]
-    },
-    "2": {
-      "name": "Torino Accent Chair",
-      "description": "Accent chair with a modern curved design. A perfect addition to any elegant interior.",
-      "features": ["Soft velvet", "Walnut legs", "Ergonomic seat", "Scandinavian design"]
-    },
-    "3": {
-      "name": "Eleganza Dining Table",
-      "description": "Solid wood dining table with a sculpted base. An artisanal masterpiece for family meals.",
-      "features": ["Solid oak wood", "Matte finish", "Seats 8 people", "Chairs included"]
-    },
-    "4": {
-      "name": "Salone Queen Bed",
-      "description": "Queen bed with a tufted headboard. Ultimate comfort for perfect nights of sleep.",
-      "features": ["Tufted headboard", "Sturdy frame", "Box spring compatible", "Contemporary design"]
-    },
-    "5": {
-      "name": "Lumina Table Lamp",
-      "description": "Elegant table lamp with a gold base and cream fabric shade.",
-      "features": ["Brass base", "Linen shade", "Dimmer included", "LED compatible"]
-    },
-    "6": {
-      "name": "Terracotta Vase Set",
-      "description": "Set of handmade ceramic vases. Perfect for adding a natural touch to your interior.",
-      "features": ["Artisan ceramic", "Set of 5 pieces", "Water resistant", "Unique design"]
-    },
-    "7": {
-      "name": "Nordic Console",
-      "description": "Elegant oak console with storage drawers. Clean Scandinavian design.",
-      "features": ["Natural oak", "4 drawers", "Natural oil finish", "Minimalist style"]
-    },
-    "8": {
-      "name": "Royal Gold Mirror",
-      "description": "Round wall mirror with an elegant gold frame. A perfect accent for any space.",
-      "features": ["Gold metal frame", "High-quality glass", "Hardware included", "80cm diameter"]
-    },
-    "9": {
-      "name": "Marble Coffee Table",
-      "description": "Coffee table with a veined white marble top and brushed brass base.",
-      "features": ["Natural marble", "Brass base", "Contemporary design", "Weight: 45kg"]
-    },
-    "10": {
-      "name": "Velvet Cushion Set",
-      "description": "Set of decorative velvet cushions in warm terracotta and beige tones.",
-      "features": ["Premium velvet", "Set of 3 pieces", "Removable covers", "Machine washable"]
-    }
-  },
-  "home": {
-    "heroAlt": "CASASHOP Living Room",
-    "welcome": "Welcome to CASASHOP",
-    "title1": "Pure Comfort,",
-    "title2": "Elegant Design",
-    "subtitle": "Discover our exclusive collection of furniture and décor to transform your home into a refined living space.",
-    "ctaCollection": "Discover the Collection",
-    "ctaStory": "Our Story",
-    "features": {
-      "delivery": {
-        "title": "Free Delivery",
-        "description": "On all orders over 500 DT"
-      },
-      "warranty": {
-        "title": "5-Year Warranty",
-        "description": "Full protection on all our furniture"
-      },
-      "support": {
-        "title": "24/7 Support",
-        "description": "Customer assistance available anytime"
-      },
-      "returns": {
-        "title": "30-Day Returns",
-        "description": "Change your mind easily after delivery"
-      }
-    },
-    "marquee": {
-      "items": [
-        "Delivery in Tunis",
-        "Italian design",
-        "Premium quality",
-        "Showroom open",
-        "Cash on delivery",
-        "New Milano collection"
-      ]
-    },
-    "packeryShop": "Shop now",
-    "deal": {
-      "badge": "Limited offer",
-      "eyebrow": "Deal of the moment",
-      "subtitle": "Grab an exceptional price before the countdown ends.",
-      "cta": "Shop now",
-      "days": "Days",
-      "hours": "Hours",
-      "minutes": "Min",
-      "seconds": "Sec"
-    },
-    "lookbook": {
-      "eyebrow": "Lookbook",
-      "title": "Style your living room",
-      "subtitle": "Hover the hotspots to discover each piece in the scene and shop instantly."
-    },
-    "bestsellers": {
-      "eyebrow": "Trending",
-      "title": "Best sellers"
-    },
-    "brandStory": {
-      "title": "The CASASHOP craft",
-      "body": "For over a decade we have selected furniture that blends comfort, craftsmanship and contemporary elegance for Tunisian homes.",
-      "years": "Years of experience",
-      "pointa": "Noble materials and refined finishes",
-      "pointb": "Design advice in our Tunis showroom",
-      "pointc": "Careful delivery and installation",
-      "cta": "Our story"
-    },
-    "brandLogos": "Our signature collections",
-    "testimonials": {
-      "eyebrow": "Trusted by many",
-      "title": "What our clients say",
-      "items": [
-        {
-          "quote": "The Milano sofa transformed our living room. Outstanding quality and flawless delivery.",
-          "name": "Amira Ben Ali",
-          "role": "Customer — Tunis"
-        },
-        {
-          "quote": "Real advice in-store, elegant pieces and excellent after-sales support.",
-          "name": "Karim Trabelsi",
-          "role": "Customer — La Marsa"
-        },
-        {
-          "quote": "Italian design, perfect finishes. CASASHOP is now our go-to for décor.",
-          "name": "Sarra Mansouri",
-          "role": "Customer — Sousse"
-        }
-      ]
-    },
-    "instagram": {
-      "eyebrow": "@casashop",
-      "title": "Shop the feed",
-      "subtitle": "Get inspired by our pieces in real spaces and click to find them in the shop."
-    },
-    "newsletter": {
-      "eyebrow": "Newsletter",
-      "title": "Get new arrivals first",
-      "subtitle": "Exclusive offers, décor tips and collection launches — straight to your inbox.",
-      "placeholder": "Your email",
-      "cta": "Subscribe",
-      "success": "Thank you! You are subscribed."
-    },
-    "exploreCategory": "Explore by Category",
-    "ourCollections": "Our Collections",
-    "viewAll": "View All",
-    "featuredProducts": "Featured Products",
-    "newArrivals": "New Arrivals",
-    "viewAllProducts": "View All",
-    "ctaTitle": "Transform Your Interior",
-    "ctaSubtitle": "Visit our showroom in Tunis to discover our full collection and get personalized advice from our design experts.",
-    "ctaButton": "Contact Us",
-    "googleReviews": "Google Reviews",
-    "reviewsTitle": "Your Feedback Matters! ⭐",
-    "reviewsBody": "Had a great experience at <brand>CASASHOP</brand>? We would love your review! Your feedback helps us improve and helps others discover quality furniture they will love.",
-    "reviewsNote": "It only takes 30 seconds to share your experience. Thank you for your support! 🙏",
-    "reviewBullet1": "✓ Help others find beautiful furniture",
-    "reviewBullet2": "✓ Support a local business",
-    "reviewBullet3": "✓ Takes only 30 seconds",
-    "writeReview": "Write a Google Review",
-    "redirectNote": "You will be redirected to Google to leave your review securely"
-  },
-  "shop": {
-    "title": "Shop",
-    "subtitle": "Explore our complete collection of carefully selected furniture and décor to elevate your interior.",
-    "filters": "Filters",
-    "categories": "Categories",
-    "allProducts": "All products",
-    "productCount": "{{count}} products",
-    "sortFeatured": "Featured",
-    "sortNewest": "Newest",
-    "sortPriceLow": "Price: Low to High",
-    "sortPriceHigh": "Price: High to Low",
-    "sortRating": "Top rated",
-    "empty": "No products found in this category."
-  },
-  "collectionsPage": {
-    "title": "Collections",
-    "subtitle": "Discover our exclusive collections, each telling a unique story of design and craftsmanship.",
-    "productCount": "{{count}} products",
-    "featuredEyebrow": "Featured Collection",
-    "featuredTitle": "Milano Collection",
-    "featuredDescription": "Our flagship collection inspired by contemporary Italian design. Combining elegance and functionality for a refined interior.",
-    "viewAllProducts": "View All Products"
-  },
-  "contact": {
-    "title": "Contact Us",
-    "subtitle": "Visit our store in Tunis to discover our furniture in person",
-    "mapTitle": "CASASHOP Location",
-    "storeName": "CASASHOP Tunisia",
-    "addressLabel": "Address",
-    "address": "Tunis 2046, Tunisia",
-    "phoneLabel": "Phone",
-    "hoursLabel": "Hours",
-    "hours": "Mon - Sat: 9am - 7pm",
-    "getDirections": "Get Directions",
-    "viewOnMaps": "View on Google Maps",
-    "formTitle": "Send Us a Message",
-    "lastName": "Last Name",
-    "firstName": "First Name",
-    "email": "Email",
-    "phone": "Phone",
-    "subject": "Subject",
-    "message": "Message",
-    "lastNamePlaceholder": "Your last name",
-    "firstNamePlaceholder": "Your first name",
-    "emailPlaceholder": "your@email.com",
-    "phonePlaceholder": "+216 XX XXX XXX",
-    "messagePlaceholder": "How can we help you?",
-    "selectSubject": "Select a subject",
-    "subjectInfo": "Information request",
-    "subjectQuote": "Quote request",
-    "subjectOrder": "Order tracking",
-    "subjectComplaint": "Complaint",
-    "subjectOther": "Other",
-    "submit": "Send Message",
-    "followUs": "Follow us on social media",
-    "toastTitle": "Message sent!",
-    "toastDesc": "We will get back to you as soon as possible.",
-    "reviewsTitle": "Your Feedback Matters! ⭐",
-    "reviewsBody": "Share your experience with CASASHOP and help others discover our quality furniture.",
-    "writeReview": "Write a Google Review"
-  },
-  "about": {
-    "heroAlt": "CASASHOP Showroom",
-    "heroTitle": "Our Story",
-    "heroSubtitle": "For over 10 years, CASASHOP has been transforming Tunisian interiors",
-    "eyebrow": "About CASASHOP",
-    "title": "Creating Exceptional Living Spaces",
-    "p1": "Founded in Tunis, CASASHOP was born from a deep passion for interior design and quality craftsmanship. Our mission is simple: help every Tunisian family create a living space that reflects their personality and lifestyle.",
-    "p2": "Our team of passionate designers travels the world in search of the most inspiring trends and the most talented artisans. Every piece in our collection is carefully selected for its exceptional design, craftsmanship, and durability.",
-    "p3": "Whether you are furnishing your first home or refreshing your existing interior, our Tunis showroom offers a unique immersive experience where you can touch, feel, and imagine every piece in your own space.",
-    "interiorAlt": "CASASHOP Interior",
-    "yearsExcellence": "Years of Excellence",
-    "stats": {
-      "experience": "Years of Experience",
-      "clients": "Happy Customers",
-      "products": "Products",
-      "rating": "Google Rating"
-    },
-    "valuesEyebrow": "Our Values",
-    "valuesTitle": "What Sets Us Apart",
-    "values": {
-      "quality": {
-        "title": "Premium Quality",
-        "description": "We select only the finest materials and work with talented artisans to create lasting pieces."
-      },
-      "service": {
-        "title": "Personalized Service",
-        "description": "Our design experts are here to guide you in creating your ideal interior."
-      },
-      "passion": {
-        "title": "Passion for Design",
-        "description": "Every piece in our collection is chosen with love for its unique aesthetic and timeless design."
-      },
-      "sustainability": {
-        "title": "Sustainable Commitment",
-        "description": "We prioritize responsible practices and environmentally respectful materials."
-      }
-    },
-    "visitTitle": "Visit Our Showroom",
-    "visitBody": "Come discover our collection in person at our Tunis showroom. Our team will be delighted to welcome you and guide you through your interior project.",
-    "address": "Tunis 2046, Tunisia",
-    "hours": "Mon - Sat: 9am - 7pm",
-    "mapTitle": "CASASHOP Location"
-  },
-  "cart": {
-    "emptyTitle": "Your cart is empty",
-    "emptySubtitle": "Discover our collection and add your favorite items.",
-    "discoverShop": "Discover the Shop",
-    "continueShopping": "Continue shopping",
-    "title": "Your Cart",
-    "checkoutTitle": "Billing Details",
-    "lastName": "Last Name",
-    "firstName": "First Name",
-    "phone": "Phone",
-    "address": "Delivery Address",
-    "city": "City",
-    "postalCode": "Postal Code",
-    "lastNamePlaceholder": "Your last name",
-    "firstNamePlaceholder": "Your first name",
-    "phonePlaceholder": "+216 XX XXX XXX",
-    "addressPlaceholder": "Delivery address",
-    "cityPlaceholder": "City",
-    "postalCodePlaceholder": "Postal code",
-    "products": "Products",
-    "subtotal": "Subtotal",
-    "total": "Total to pay",
-    "paymentCod": "Cash on Delivery",
-    "proceed": "Proceed to Payment",
-    "placeOrder": "Place Order",
-    "backToCart": "Back to cart",
-    "toastTitle": "Order placed successfully!",
-    "toastDesc": "You will receive a confirmation SMS shortly."
-  },
-  "notFound": {
-    "message": "Oops! Page not found",
-    "home": "Return to Home"
-  },
-  "floating": {
-    "open": "Open contact options",
-    "close": "Close",
-    "instagram": "Instagram",
-    "facebook": "Facebook",
-    "whatsapp": "WhatsApp",
-    "call": "Call"
-  }
+    "common":  {
+                   "currency":  "DT",
+                   "brand":  "Manzili"
+               },
+    "nav":  {
+                "home":  "Home",
+                "shop":  "Shop",
+                "collections":  "Collections",
+                "about":  "About",
+                "contact":  "Contact"
+            },
+    "header":  {
+                   "location":  "Tunis, Tunisia",
+                   "reviews":  "4.2 (32 reviews)",
+                   "searchPlaceholder":  "Search products...",
+                   "languageLabel":  "Language"
+               },
+    "footer":  {
+                   "tagline":  "Your destination for elegant furniture and décor that transforms your home into a refined living space.",
+                   "quickLinks":  "Quick Links",
+                   "categories":  "Categories",
+                   "contact":  "Contact",
+                   "address":  "Tunis 2046, Tunisia",
+                   "hours":  "Mon - Sat: 9am - 7pm",
+                   "copyright":  "© {{year}} Manzili Tunisia. All rights reserved.",
+                   "privacy":  "Privacy Policy",
+                   "terms":  "Terms \u0026 Conditions"
+               },
+    "categories":  {
+                       "chaises":  "Chairs",
+                       "tables":  "Tables",
+                       "horloges":  "Wall clocks",
+                       "lustres":  "Chandeliers"
+                   },
+    "collections":  {
+                        "essentiel":  "Design chairs for every space",
+                        "artisan":  "Elegant and functional tables",
+                        "decor":  "Decorative wall clocks",
+                        "lumiere":  "Chandeliers and ambient lighting"
+                    },
+    "product":  {
+                    "badgeNew":  "New",
+                    "badgeSale":  "Sale",
+                    "addToCart":  "Add to cart",
+                    "notFound":  "Product not found",
+                    "backToShop":  "Back to shop",
+                    "reviewsCount":  "({{count}} reviews)",
+                    "features":  "Features:",
+                    "shipping":  "Shipping",
+                    "shippingNote":  "Free from 500 DT",
+                    "warranty":  "Warranty",
+                    "warrantyNote":  "5 years",
+                    "returns":  "Returns",
+                    "returnsNote":  "30 days",
+                    "related":  "Related Products",
+                    "toastAdded":  "Added to cart!",
+                    "toastAddedDesc":  "{{qty}}x {{name}} added to your cart.",
+                    "views":  "views"
+                },
+    "products":  {
+                     "chaise-type-1":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 1",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-type-10":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 10",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-11":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 11",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-12":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 12",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-13":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 13",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-14":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 14",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-15":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 15",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-16":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 16",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-17":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 17",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-18":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 18",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-19":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 19",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-20":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 20",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-21":  {
+                                            "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                            "name":  "Chair Design 21",
+                                            "features":  [
+                                                             "Contemporary design",
+                                                             "Refined finishes",
+                                                             "Everyday comfort",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "chaise-type-3":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 3",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-type-4":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 4",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-type-5":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 5",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-type-6":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 6",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-type-7":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 7",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-type-8":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 8",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-type-9":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 9",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "chaise-random-1":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 01",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-2":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 02",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-3":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 03",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-4":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 04",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-5":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 05",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-6":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 06",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-7":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 07",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-8":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 08",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-9":  {
+                                             "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                             "name":  "Chair Unique 09",
+                                             "features":  [
+                                                              "Contemporary design",
+                                                              "Refined finishes",
+                                                              "Everyday comfort",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "chaise-random-10":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 10",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-11":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 11",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-12":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 12",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-13":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 13",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-14":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 14",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-15":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 15",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-16":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 16",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-17":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 17",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-18":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 18",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-19":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 19",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-random-20":  {
+                                              "description":  "Unique chair with a distinctive design. Selected for its character and quality.",
+                                              "name":  "Chair Unique 20",
+                                              "features":  [
+                                                               "Contemporary design",
+                                                               "Refined finishes",
+                                                               "Everyday comfort",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "chaise-type-2":  {
+                                           "description":  "Design chair available in multiple colors. Comfortable structure and refined finish for living or dining rooms.",
+                                           "name":  "Chair Design 2",
+                                           "features":  [
+                                                            "Contemporary design",
+                                                            "Refined finishes",
+                                                            "Everyday comfort",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "table-type-1":  {
+                                          "description":  "Elegant table available in multiple finishes. Ideal for the dining room or living area.",
+                                          "name":  "Table Design 1",
+                                          "features":  [
+                                                           "Quality materials",
+                                                           "Elegant design",
+                                                           "Durable finish",
+                                                           "Delivery in Tunisia"
+                                                       ]
+                                      },
+                     "table-type-1-m1":  {
+                                             "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                             "name":  "Table Design 1-m1",
+                                             "features":  [
+                                                              "Quality materials",
+                                                              "Elegant design",
+                                                              "Durable finish",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "table-type-10":  {
+                                           "description":  "Elegant table available in multiple finishes. Ideal for the dining room or living area.",
+                                           "name":  "Table Design 10",
+                                           "features":  [
+                                                            "Quality materials",
+                                                            "Elegant design",
+                                                            "Durable finish",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "table-type-11":  {
+                                           "description":  "Elegant table available in multiple finishes. Ideal for the dining room or living area.",
+                                           "name":  "Table Design 11",
+                                           "features":  [
+                                                            "Quality materials",
+                                                            "Elegant design",
+                                                            "Durable finish",
+                                                            "Delivery in Tunisia"
+                                                        ]
+                                       },
+                     "table-type-12-m1":  {
+                                              "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                              "name":  "Table Design 12-m1",
+                                              "features":  [
+                                                               "Quality materials",
+                                                               "Elegant design",
+                                                               "Durable finish",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "table-type-13-m1":  {
+                                              "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                              "name":  "Table Design 13-m1",
+                                              "features":  [
+                                                               "Quality materials",
+                                                               "Elegant design",
+                                                               "Durable finish",
+                                                               "Delivery in Tunisia"
+                                                           ]
+                                          },
+                     "table-type-2":  {
+                                          "description":  "Elegant table available in multiple finishes. Ideal for the dining room or living area.",
+                                          "name":  "Table Design 2",
+                                          "features":  [
+                                                           "Quality materials",
+                                                           "Elegant design",
+                                                           "Durable finish",
+                                                           "Delivery in Tunisia"
+                                                       ]
+                                      },
+                     "table-type-2-m1":  {
+                                             "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                             "name":  "Table Design 2-m1",
+                                             "features":  [
+                                                              "Quality materials",
+                                                              "Elegant design",
+                                                              "Durable finish",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "table-type-3":  {
+                                          "description":  "Elegant table available in multiple finishes. Ideal for the dining room or living area.",
+                                          "name":  "Table Design 3",
+                                          "features":  [
+                                                           "Quality materials",
+                                                           "Elegant design",
+                                                           "Durable finish",
+                                                           "Delivery in Tunisia"
+                                                       ]
+                                      },
+                     "table-type-4-m1":  {
+                                             "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                             "name":  "Table Design 4-m1",
+                                             "features":  [
+                                                              "Quality materials",
+                                                              "Elegant design",
+                                                              "Durable finish",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "table-type-5-m1":  {
+                                             "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                             "name":  "Table Design 5-m1",
+                                             "features":  [
+                                                              "Quality materials",
+                                                              "Elegant design",
+                                                              "Durable finish",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "table-type-6-m1":  {
+                                             "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                             "name":  "Table Design 6-m1",
+                                             "features":  [
+                                                              "Quality materials",
+                                                              "Elegant design",
+                                                              "Durable finish",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "table-type-7-m1":  {
+                                             "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                             "name":  "Table Design 7-m1",
+                                             "features":  [
+                                                              "Quality materials",
+                                                              "Elegant design",
+                                                              "Durable finish",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "table-type-8-m1":  {
+                                             "description":  "Table shown from multiple angles. Refined design with a strong presence in your space.",
+                                             "name":  "Table Design 8-m1",
+                                             "features":  [
+                                                              "Quality materials",
+                                                              "Elegant design",
+                                                              "Durable finish",
+                                                              "Delivery in Tunisia"
+                                                          ]
+                                         },
+                     "table-type-9":  {
+                                          "description":  "Elegant table available in multiple finishes. Ideal for the dining room or living area.",
+                                          "name":  "Table Design 9",
+                                          "features":  [
+                                                           "Quality materials",
+                                                           "Elegant design",
+                                                           "Durable finish",
+                                                           "Delivery in Tunisia"
+                                                       ]
+                                      },
+                     "table-random-1":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 01",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "table-random-2":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 02",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "table-random-3":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 03",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "table-random-4":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 04",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "table-random-5":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 05",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "table-random-6":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 06",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "table-random-7":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 07",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "table-random-8":  {
+                                            "description":  "Unique table with a singular style. A distinctive piece for your living space.",
+                                            "name":  "Table Unique 08",
+                                            "features":  [
+                                                             "Quality materials",
+                                                             "Elegant design",
+                                                             "Durable finish",
+                                                             "Delivery in Tunisia"
+                                                         ]
+                                        },
+                     "horloge-1":  {
+                                       "description":  "Decorative wall clock. An elegant accent to dress your walls with style.",
+                                       "name":  "Wall Clock 01",
+                                       "features":  [
+                                                        "Wall décor",
+                                                        "Modern design",
+                                                        "Easy to install",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "horloge-2":  {
+                                       "description":  "Decorative wall clock. An elegant accent to dress your walls with style.",
+                                       "name":  "Wall Clock 02",
+                                       "features":  [
+                                                        "Wall décor",
+                                                        "Modern design",
+                                                        "Easy to install",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "horloge-3":  {
+                                       "description":  "Decorative wall clock. An elegant accent to dress your walls with style.",
+                                       "name":  "Wall Clock 03",
+                                       "features":  [
+                                                        "Wall décor",
+                                                        "Modern design",
+                                                        "Easy to install",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "horloge-4":  {
+                                       "description":  "Decorative wall clock. An elegant accent to dress your walls with style.",
+                                       "name":  "Wall Clock 04",
+                                       "features":  [
+                                                        "Wall décor",
+                                                        "Modern design",
+                                                        "Easy to install",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-2":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 02",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-3":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 03",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-4":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 04",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-5":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 05",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-6":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 06",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-7":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 07",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-8":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 08",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-9":  {
+                                      "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                      "name":  "Chandelier 09",
+                                      "features":  [
+                                                       "Design lighting",
+                                                       "Decorative presence",
+                                                       "Standard installation",
+                                                       "Delivery in Tunisia"
+                                                   ]
+                                  },
+                     "lustre-10":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 10",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-11":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 11",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-12":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 12",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-13":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 13",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-14":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 14",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-15":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 15",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-16":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 16",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-17":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 17",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-18":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 18",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-19":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 19",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-20":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 20",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-21":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 21",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   },
+                     "lustre-22":  {
+                                       "description":  "Design chandelier to light and elevate your interior. Luminous presence and aesthetic appeal.",
+                                       "name":  "Chandelier 22",
+                                       "features":  [
+                                                        "Design lighting",
+                                                        "Decorative presence",
+                                                        "Standard installation",
+                                                        "Delivery in Tunisia"
+                                                    ]
+                                   }
+                 },
+    "home":  {
+                 "heroAlt":  "Manzili Living Room",
+                 "welcome":  "Welcome to Manzili",
+                 "title1":  "Pure Comfort,",
+                 "title2":  "Elegant Design",
+                 "subtitle":  "Discover our exclusive collection of furniture and décor to transform your home into a refined living space.",
+                 "ctaCollection":  "Discover the Collection",
+                 "ctaStory":  "Our Story",
+                 "features":  {
+                                  "delivery":  {
+                                                   "title":  "Free Delivery",
+                                                   "description":  "On all orders over 500 DT"
+                                               },
+                                  "warranty":  {
+                                                   "title":  "5-Year Warranty",
+                                                   "description":  "Full protection on all our furniture"
+                                               },
+                                  "support":  {
+                                                  "title":  "24/7 Support",
+                                                  "description":  "Customer assistance available anytime"
+                                              },
+                                  "returns":  {
+                                                  "title":  "30-Day Returns",
+                                                  "description":  "Change your mind easily after delivery"
+                                              }
+                              },
+                 "marquee":  {
+                                 "items":  [
+                                               "Delivery in Tunis",
+                                               "Italian design",
+                                               "Premium quality",
+                                               "Showroom open",
+                                               "Cash on delivery",
+                                               "New Milano collection"
+                                           ]
+                             },
+                 "packeryShop":  "Shop now",
+                 "deal":  {
+                              "badge":  "Limited offer",
+                              "eyebrow":  "Deal of the moment",
+                              "subtitle":  "Grab an exceptional price before the countdown ends.",
+                              "cta":  "Shop now",
+                              "days":  "Days",
+                              "hours":  "Hours",
+                              "minutes":  "Min",
+                              "seconds":  "Sec"
+                          },
+                 "lookbook":  {
+                                  "eyebrow":  "Lookbook",
+                                  "title":  "Style your living room",
+                                  "subtitle":  "Hover the hotspots to discover each piece in the scene and shop instantly."
+                              },
+                 "bestsellers":  {
+                                     "eyebrow":  "Trending",
+                                     "title":  "Best sellers"
+                                 },
+                 "brandStory":  {
+                                    "title":  "The Manzili craft",
+                                    "body":  "For over a decade we have selected furniture that blends comfort, craftsmanship and contemporary elegance for Tunisian homes.",
+                                    "years":  "Years of experience",
+                                    "pointa":  "Noble materials and refined finishes",
+                                    "pointb":  "Design advice in our Tunis showroom",
+                                    "pointc":  "Careful delivery and installation",
+                                    "cta":  "Our story"
+                                },
+                 "brandLogos":  "Our signature collections",
+                 "testimonials":  {
+                                      "eyebrow":  "Trusted by many",
+                                      "title":  "What our clients say",
+                                      "items":  [
+                                                    {
+                                                        "quote":  "The Milano sofa transformed our living room. Outstanding quality and flawless delivery.",
+                                                        "name":  "Amira Ben Ali",
+                                                        "role":  "Customer — Tunis"
+                                                    },
+                                                    {
+                                                        "quote":  "Real advice in-store, elegant pieces and excellent after-sales support.",
+                                                        "name":  "Karim Trabelsi",
+                                                        "role":  "Customer — La Marsa"
+                                                    },
+                                                    {
+                                                        "quote":  "Italian design, perfect finishes. Manzili is now our go-to for décor.",
+                                                        "name":  "Sarra Mansouri",
+                                                        "role":  "Customer — Sousse"
+                                                    }
+                                                ]
+                                  },
+                 "instagram":  {
+                                   "eyebrow":  "@manzili",
+                                   "title":  "Shop the feed",
+                                   "subtitle":  "Get inspired by our pieces in real spaces and click to find them in the shop."
+                               },
+                 "newsletter":  {
+                                    "eyebrow":  "Newsletter",
+                                    "title":  "Get new arrivals first",
+                                    "subtitle":  "Exclusive offers, décor tips and collection launches — straight to your inbox.",
+                                    "placeholder":  "Your email",
+                                    "cta":  "Subscribe",
+                                    "success":  "Thank you! You are subscribed."
+                                },
+                 "exploreCategory":  "Explore by Category",
+                 "ourCollections":  "Our Collections",
+                 "viewAll":  "View All",
+                 "featuredProducts":  "Featured Products",
+                 "newArrivals":  "New Arrivals",
+                 "viewAllProducts":  "View All",
+                 "ctaTitle":  "Transform Your Interior",
+                 "ctaSubtitle":  "Visit our showroom in Tunis to discover our full collection and get personalized advice from our design experts.",
+                 "ctaButton":  "Contact Us",
+                 "googleReviews":  "Google Reviews",
+                 "reviewsTitle":  "Your Feedback Matters! ⭐",
+                 "reviewsBody":  "Had a great experience at \u003cbrand\u003eManzili\u003c/brand\u003e? We would love your review! Your feedback helps us improve and helps others discover quality furniture they will love.",
+                 "reviewsNote":  "It only takes 30 seconds to share your experience. Thank you for your support! 🙏",
+                 "reviewBullet1":  "✓ Help others find beautiful furniture",
+                 "reviewBullet2":  "✓ Support a local business",
+                 "reviewBullet3":  "✓ Takes only 30 seconds",
+                 "writeReview":  "Write a Google Review",
+                 "redirectNote":  "You will be redirected to Google to leave your review securely"
+             },
+    "shop":  {
+                 "title":  "Shop",
+                 "subtitle":  "Explore our complete collection of carefully selected furniture and décor to elevate your interior.",
+                 "filters":  "Filters",
+                 "categories":  "Categories",
+                 "allProducts":  "All products",
+                 "productCount":  "{{count}} products",
+                 "sortFeatured":  "Featured",
+                 "sortNewest":  "Newest",
+                 "sortPriceLow":  "Price: Low to High",
+                 "sortPriceHigh":  "Price: High to Low",
+                 "sortRating":  "Top rated",
+                 "empty":  "No products found in this category."
+             },
+    "collectionsPage":  {
+                            "title":  "Collections",
+                            "subtitle":  "Discover our exclusive collections, each telling a unique story of design and craftsmanship.",
+                            "productCount":  "{{count}} products",
+                            "featuredEyebrow":  "Featured Collection",
+                            "featuredTitle":  "Essentiel Collection",
+                            "featuredDescription":  "Our selected chairs, tables, wall clocks and chandeliers for an elegant contemporary home.",
+                            "viewAllProducts":  "View All Products"
+                        },
+    "contact":  {
+                    "title":  "Contact Us",
+                    "subtitle":  "Visit our store in Tunis to discover our furniture in person",
+                    "mapTitle":  "Manzili Location",
+                    "storeName":  "Manzili Tunisia",
+                    "addressLabel":  "Address",
+                    "address":  "Tunis 2046, Tunisia",
+                    "phoneLabel":  "Phone",
+                    "hoursLabel":  "Hours",
+                    "hours":  "Mon - Sat: 9am - 7pm",
+                    "getDirections":  "Get Directions",
+                    "viewOnMaps":  "View on Google Maps",
+                    "formTitle":  "Send Us a Message",
+                    "lastName":  "Last Name",
+                    "firstName":  "First Name",
+                    "email":  "Email",
+                    "phone":  "Phone",
+                    "subject":  "Subject",
+                    "message":  "Message",
+                    "lastNamePlaceholder":  "Your last name",
+                    "firstNamePlaceholder":  "Your first name",
+                    "emailPlaceholder":  "your@email.com",
+                    "phonePlaceholder":  "+216 52 271 887",
+                    "messagePlaceholder":  "How can we help you?",
+                    "selectSubject":  "Select a subject",
+                    "subjectInfo":  "Information request",
+                    "subjectQuote":  "Quote request",
+                    "subjectOrder":  "Order tracking",
+                    "subjectComplaint":  "Complaint",
+                    "subjectOther":  "Other",
+                    "submit":  "Send Message",
+                    "followUs":  "Follow us on social media",
+                    "toastTitle":  "Message sent!",
+                    "toastDesc":  "We will get back to you as soon as possible.",
+                    "reviewsTitle":  "Your Feedback Matters! ⭐",
+                    "reviewsBody":  "Share your experience with Manzili and help others discover our quality furniture.",
+                    "writeReview":  "Write a Google Review"
+                },
+    "about":  {
+                  "heroAlt":  "Manzili Showroom",
+                  "heroTitle":  "Our Story",
+                  "heroSubtitle":  "For over 10 years, Manzili has been transforming Tunisian interiors",
+                  "eyebrow":  "About Manzili",
+                  "title":  "Creating Exceptional Living Spaces",
+                  "p1":  "Founded in Tunis, Manzili was born from a deep passion for interior design and quality craftsmanship. Our mission is simple: help every Tunisian family create a living space that reflects their personality and lifestyle.",
+                  "p2":  "Our team of passionate designers travels the world in search of the most inspiring trends and the most talented artisans. Every piece in our collection is carefully selected for its exceptional design, craftsmanship, and durability.",
+                  "p3":  "Whether you are furnishing your first home or refreshing your existing interior, our Tunis showroom offers a unique immersive experience where you can touch, feel, and imagine every piece in your own space.",
+                  "interiorAlt":  "Manzili Interior",
+                  "yearsExcellence":  "Years of Excellence",
+                  "stats":  {
+                                "experience":  "Years of Experience",
+                                "clients":  "Happy Customers",
+                                "products":  "Products",
+                                "rating":  "Google Rating"
+                            },
+                  "valuesEyebrow":  "Our Values",
+                  "valuesTitle":  "What Sets Us Apart",
+                  "values":  {
+                                 "quality":  {
+                                                 "title":  "Premium Quality",
+                                                 "description":  "We select only the finest materials and work with talented artisans to create lasting pieces."
+                                             },
+                                 "service":  {
+                                                 "title":  "Personalized Service",
+                                                 "description":  "Our design experts are here to guide you in creating your ideal interior."
+                                             },
+                                 "passion":  {
+                                                 "title":  "Passion for Design",
+                                                 "description":  "Every piece in our collection is chosen with love for its unique aesthetic and timeless design."
+                                             },
+                                 "sustainability":  {
+                                                        "title":  "Sustainable Commitment",
+                                                        "description":  "We prioritize responsible practices and environmentally respectful materials."
+                                                    }
+                             },
+                  "visitTitle":  "Visit Our Showroom",
+                  "visitBody":  "Come discover our collection in person at our Tunis showroom. Our team will be delighted to welcome you and guide you through your interior project.",
+                  "address":  "Tunis 2046, Tunisia",
+                  "hours":  "Mon - Sat: 9am - 7pm",
+                  "mapTitle":  "Manzili Location"
+              },
+    "cart":  {
+                 "emptyTitle":  "Your cart is empty",
+                 "emptySubtitle":  "Discover our collection and add your favorite items.",
+                 "discoverShop":  "Discover the Shop",
+                 "continueShopping":  "Continue shopping",
+                 "title":  "Your Cart",
+                 "checkoutTitle":  "Billing Details",
+                 "lastName":  "Last Name",
+                 "firstName":  "First Name",
+                 "phone":  "Phone",
+                 "address":  "Delivery Address",
+                 "city":  "City",
+                 "postalCode":  "Postal Code",
+                 "lastNamePlaceholder":  "Your last name",
+                 "firstNamePlaceholder":  "Your first name",
+                 "phonePlaceholder":  "+216 52 271 887",
+                 "addressPlaceholder":  "Delivery address",
+                 "cityPlaceholder":  "City",
+                 "postalCodePlaceholder":  "Postal code",
+                 "products":  "Products",
+                 "subtotal":  "Subtotal",
+                 "total":  "Total to pay",
+                 "paymentCod":  "Cash on Delivery",
+                 "proceed":  "Proceed to Payment",
+                 "placeOrder":  "Place Order",
+                 "backToCart":  "Back to cart",
+                 "toastTitle":  "Order placed successfully!",
+                 "toastDesc":  "You will receive a confirmation SMS shortly."
+             },
+    "notFound":  {
+                     "message":  "Oops! Page not found",
+                     "home":  "Return to Home"
+                 },
+    "floating":  {
+                     "open":  "Open contact options",
+                     "close":  "Close",
+                     "instagram":  "Instagram",
+                     "facebook":  "Facebook",
+                     "whatsapp":  "WhatsApp",
+                     "call":  "Call"
+                 }
 }

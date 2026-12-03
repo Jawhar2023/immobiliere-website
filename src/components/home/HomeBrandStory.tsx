@@ -38,7 +38,7 @@ const HomeBrandStory = () => {
           transition={{ delay: 0.1 }}
         >
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-accent">
-            CASASHOP
+            Manzili
           </p>
           <h2 className="font-display text-3xl font-bold text-foreground md:text-5xl">
             {t("home.brandStory.title")}

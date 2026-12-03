@@ -26,6 +26,9 @@ const KNOWN: Record<string, CategoryLabelTriplet> = {
   tables: { labelFr: "Tables", labelEn: "Tables", labelAr: "طاولات" },
   chaises: { labelFr: "Chaises", labelEn: "Chairs", labelAr: "كراسي" },
   chairs: { labelFr: "Chaises", labelEn: "Chairs", labelAr: "كراسي" },
+  horloges: { labelFr: "Horloges murales", labelEn: "Wall clocks", labelAr: "ساعات حائط" },
+  lustres: { labelFr: "Lustres", labelEn: "Chandeliers", labelAr: "ثريات" },
+  lighting: { labelFr: "Lustres", labelEn: "Chandeliers", labelAr: "ثريات" },
   rangement: { labelFr: "Rangement", labelEn: "Storage", labelAr: "تخزين" },
   storage: { labelFr: "Rangement", labelEn: "Storage", labelAr: "تخزين" },
 };
